@@ -1,91 +1,84 @@
 <div align="center">
-   <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
+
+# Hola, soy Yordany Almeda
+
+### Full Stack Developer · AI Engineering · Automatización
+
+Construyo aplicaciones web, APIs y soluciones con inteligencia artificial para resolver problemas reales.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-p6iv.onrender.com)
+
 </div>
 
-<h3 align="center">
-  Hola, soy Yordany Almeda, alias RiverFlow96
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
+## Sobre mí
 
-## 🛠 &nbsp;Tech Stack
+Soy estudiante de Ingeniería en Ciencias Informáticas y desarrollador Full Stack con aproximadamente cuatro años de experiencia práctica.
 
-#### 🔧 Languages
+Me enfoco en:
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,html,css,js,ts,python,c,cpp,java,bash" />
-  </a>
-</p>
+- Desarrollo de aplicaciones web Full Stack.
+- APIs REST y arquitecturas backend.
+- Integración de modelos de lenguaje y aplicaciones con IA.
+- Sistemas multi-agente y orquestación.
+- Automatizaciones con n8n.
+- Contenerización, CI/CD y despliegue en la nube.
 
-#### 🖥️ Frameworks
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nodejs,tailwindcss,django" />
-  </a>
-</p>
+Me interesa crear software mantenible y convertir necesidades concretas en soluciones funcionales.
 
-#### 🤖 AI Agents
-<p align="left">
-  <img src="https://img.shields.io/badge/ADE%20Orca-5A3E85?style=for-the-badge&logo=OpenAI&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude--Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Antigravity-111827?style=for-the-badge&logo=ai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Copilot-0969DA?style=for-the-badge&logo=githubcopilot&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=codacy&logoColor=white" />
-</p>
+## Tecnologías principales
 
-#### 💻 Operative Systems
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arch,windows,linux,debian,ubuntu" />
-  </a>
-</p>
+### Lenguajes y desarrollo web
 
-#### 📚 Libraries
+Python · JavaScript · TypeScript · Java · C++ · Bash
 
-![Numpy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+React · Vite · Next.js · Django · Django REST Framework · Node.js · Tailwind CSS
 
-#### 🔧 Tools
+### Inteligencia artificial y automatización
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+- Integración de APIs de LLM.
+- Aplicaciones con IA generativa.
+- Sistemas multi-agente y agent orchestration.
+- MCP.
+- OpenAI, Anthropic, Gemini, Ollama y otros proveedores.
+- n8n y flujos automatizados.
+- Automatizaciones para WhatsApp, Telegram y YouTube.
 
-## 📊 Profile Statistics
+### DevOps y datos
+
+Docker · Docker Compose · GitHub Actions · Linux · Supabase · MySQL · SQLite · REST APIs · JWT · CI/CD · Render · Cloudflare
+
+## Proyectos destacados
+
+### FreeMarket
+
+Plataforma de comercio electrónico Full Stack desarrollada con React y Django REST Framework.
+
+Incluye registro y autenticación con JWT, productos, categorías, búsqueda, favoritos, carrito de compras, administración, gestión de imágenes, contenedores y despliegue cloud.
+
+### FullStack TodoList
+
+Aplicación de gestión de tareas con integración de inteligencia artificial.
+
+Incluye frontend con React, backend con Django REST Framework, autenticación JWT, generación automática de títulos, descripciones y categorías, además de integración con diferentes modelos y APIs de IA.
+
+### POS Sistema de Ventas e Inventario
+
+Aplicación multiplataforma orientada a la gestión de ventas, productos e inventario, con una arquitectura pensada para ser reutilizable en diferentes entornos.
+
+## Actualmente
+
+- Mejorando mis proyectos Full Stack.
+- Explorando nuevas aplicaciones de IA generativa.
+- Construyendo automatizaciones y sistemas con agentes.
+- Compartiendo aprendizajes sobre desarrollo web, IA y software.
+
+## Contacto
+
+- Portfolio: [portfolio-p6iv.onrender.com](https://portfolio-p6iv.onrender.com)
+- GitHub: [github.com/RiverFlow96](https://github.com/RiverFlow96)
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=RiverFlow96&theme=algolia&show_icons=true&count_private=true&bg_color=1e2b3c&border_color=B2E0FF&icon_color=95ccff&border_radius=20&include_all_commits=true)
-<br>
+Gracias por visitar mi perfil.
 
-</div>
- 
-### 💳 Github Profile Summary Card
- 
-<div align="center">
-  
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RiverFlow96&theme=github_dark)
-  
-</div>
- 
-### ⏱ Streak Stats
- 
-<div align="center">
-  
-[![GitHub Streak](https://streak-stats.demolab.com/?user=DenverCoder1)](https://git.io/streak-stats)
-
-</div>
- 
-### 📈 Activity Graph
- 
-[![RiverFlow96 github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=RiverFlow96&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-### 📊 Most Used Language
-
-<div align="center">
-  
-[![](https://github-readme-stats.vercel.app/api/top-langs?username=RiverFlow96&show_icons=true&locale=en&layout=compact&theme=radical)]()
 </div>
