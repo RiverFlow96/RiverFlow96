@@ -1,84 +1,108 @@
 <div align="center">
 
-# Hola, soy Yordany Almeda
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:172554&height=190&section=header&text=Yordany%20Almeda&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineering%20%7C%20Automation&descAlignY=60&descSize=16" width="100%" />
 
-### Full Stack Developer · AI Engineering · Automatización
+### Construyo software web e integro IA para resolver problemas reales
 
-Construyo aplicaciones web, APIs y soluciones con inteligencia artificial para resolver problemas reales.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-p6iv.onrender.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge)](https://portfolio-p6iv.onrender.com)
+[![GitHub](https://img.shields.io/badge/GitHub-RiverFlow96-111827?style=for-the-badge&logo=github)](https://github.com/RiverFlow96)
 
 </div>
 
-## Sobre mí
+---
 
-Soy estudiante de Ingeniería en Ciencias Informáticas y desarrollador Full Stack con aproximadamente cuatro años de experiencia práctica.
+## 👋 Sobre mí
 
-Me enfoco en:
+🎓 Estudiante de Ingeniería en Ciencias Informáticas  
+💻 Desarrollador Full Stack con aproximadamente 4 años de experiencia práctica  
+🤖 Enfocado en aplicaciones con IA, agentes y automatización  
+🌍 Abierto a oportunidades remotas, freelance y colaboraciones
 
-- Desarrollo de aplicaciones web Full Stack.
-- APIs REST y arquitecturas backend.
-- Integración de modelos de lenguaje y aplicaciones con IA.
-- Sistemas multi-agente y orquestación.
-- Automatizaciones con n8n.
-- Contenerización, CI/CD y despliegue en la nube.
+Me gusta convertir necesidades concretas en aplicaciones útiles y mantenibles, desde la interfaz hasta las APIs y el despliegue.
 
-Me interesa crear software mantenible y convertir necesidades concretas en soluciones funcionales.
+## 🧰 Mi stack
 
-## Tecnologías principales
+| **Frontend** | **Backend** | **IA y automatización** | **DevOps y datos** |
+|:---:|:---:|:---:|:---:|
+| React · Vite · Next.js | Python · Django · Node.js | LLM APIs · MCP | Docker · CI/CD |
+| TypeScript · Tailwind | REST · JWT | Agentes · n8n | Linux · GitHub Actions |
+| Zustand · JavaScript | Django REST Framework | OpenAI · Gemini · Ollama | Supabase · MySQL · SQLite |
 
-### Lenguajes y desarrollo web
+## 🚀 Proyectos destacados
 
-Python · JavaScript · TypeScript · Java · C++ · Bash
+<table>
+<tr>
+<td width="50%" valign="top">
 
-React · Vite · Next.js · Django · Django REST Framework · Node.js · Tailwind CSS
+### 🛒 FreeMarket
+**Plataforma de comercio electrónico Full Stack**
 
-### Inteligencia artificial y automatización
+React y Django REST Framework para gestionar productos, categorías, búsqueda, favoritos y carrito.
 
-- Integración de APIs de LLM.
-- Aplicaciones con IA generativa.
-- Sistemas multi-agente y agent orchestration.
-- MCP.
-- OpenAI, Anthropic, Gemini, Ollama y otros proveedores.
-- n8n y flujos automatizados.
-- Automatizaciones para WhatsApp, Telegram y YouTube.
+`React` `Django REST` `JWT` `Docker`
 
-### DevOps y datos
+</td>
+<td width="50%" valign="top">
 
-Docker · Docker Compose · GitHub Actions · Linux · Supabase · MySQL · SQLite · REST APIs · JWT · CI/CD · Render · Cloudflare
+### ✅ FullStack TodoList
+**Gestión de tareas con IA**
 
-## Proyectos destacados
+La IA genera títulos, descripciones y categorías. Frontend React, API Django e integración con varios modelos.
 
-### FreeMarket
+`React` `Python` `LLM APIs` `JWT`
 
-Plataforma de comercio electrónico Full Stack desarrollada con React y Django REST Framework.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Incluye registro y autenticación con JWT, productos, categorías, búsqueda, favoritos, carrito de compras, administración, gestión de imágenes, contenedores y despliegue cloud.
+### 📦 POS
+**Ventas e inventario multiplataforma**
 
-### FullStack TodoList
+Aplicación para administrar ventas, productos e inventario, diseñada para reutilizarse en distintos entornos.
 
-Aplicación de gestión de tareas con integración de inteligencia artificial.
+`Software multiplataforma` `Inventario`
 
-Incluye frontend con React, backend con Django REST Framework, autenticación JWT, generación automática de títulos, descripciones y categorías, además de integración con diferentes modelos y APIs de IA.
+</td>
+<td width="50%" valign="top">
 
-### POS Sistema de Ventas e Inventario
+### ⚙️ Automatización con IA
+**Flujos conectados a herramientas cotidianas**
 
-Aplicación multiplataforma orientada a la gestión de ventas, productos e inventario, con una arquitectura pensada para ser reutilizable en diferentes entornos.
+Automatizaciones con n8n e integraciones de IA para WhatsApp, Telegram y YouTube.
 
-## Actualmente
+`n8n` `LLMs` `MCP` `APIs`
 
-- Mejorando mis proyectos Full Stack.
-- Explorando nuevas aplicaciones de IA generativa.
-- Construyendo automatizaciones y sistemas con agentes.
-- Compartiendo aprendizajes sobre desarrollo web, IA y software.
+</td>
+</tr>
+</table>
 
-## Contacto
+## 🧠 En lo que estoy trabajando
 
-- Portfolio: [portfolio-p6iv.onrender.com](https://portfolio-p6iv.onrender.com)
-- GitHub: [github.com/RiverFlow96](https://github.com/RiverFlow96)
+- Construir aplicaciones Full Stack y mejorar su arquitectura.
+- Explorar agentes de IA y orquestación.
+- Crear automatizaciones que ahorren trabajo repetitivo.
+- Compartir lo que aprendo sobre software e inteligencia artificial.
+
+## 📊 GitHub
 
 <div align="center">
 
-Gracias por visitar mi perfil.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=RiverFlow96&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RiverFlow96&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RiverFlow96&theme=tokyo-night&hide_border=true&area=true" width="96%" />
+
+</div>
+
+## 📬 Contacto
+
+¿Tienes una idea, una oportunidad o quieres colaborar?
+
+**[Visita mi portafolio](https://portfolio-p6iv.onrender.com)**
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0f766e&height=100&section=footer" width="100%" />
 
 </div>
