@@ -28,17 +28,6 @@ Actualmente profundizo en **ingeniería de IA, MCP, orquestación de agentes y d
   <img src="./assets/tech-lab.svg" width="100%" alt="Frontend: React, Next.js, TypeScript, Tailwind. Backend: Python, Django, Node.js, REST. AI: OpenAI, Gemini, MCP, n8n. Data and delivery: Supabase, Docker, Linux, GitHub Actions." />
 </div>
 
-**Frontend** · React, Next.js, Vite, TypeScript, JavaScript, Tailwind CSS, Zustand  
-**Backend** · Python, Django, Django REST Framework, Node.js, REST, JWT  
-**AI & Automation** · OpenAI, Gemini, LLM APIs, MCP, agentes, n8n  
-**Data & Infrastructure** · Supabase, MySQL, SQLite, Docker, Linux, GitHub Actions
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vite,py,django,nodejs,supabase,mysql,sqlite,docker,linux,git,githubactions&amp;perline=8" alt="Technology brand icons" />
-
-</div>
-
 ### Connected systems
 
 <img src="./assets/system-architecture.svg" width="100%" alt="Example architecture connecting a frontend, API, AI orchestration and data services" />
