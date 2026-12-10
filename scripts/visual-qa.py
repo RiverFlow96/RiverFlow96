@@ -118,8 +118,8 @@ def main():
                 const outside=texts.filter(t=>t.x<-.5||t.y<-.5||t.x+t.w>box.width+.5||t.y+t.h>box.height+.5);
                 const overlaps=[];for(let i=0;i<texts.length;i++)for(let j=i+1;j<texts.length;j++){let a=texts[i],b=texts[j];let w=Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x),h=Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y);if(w>3&&h>3&&w*h>Math.min(a.w*a.h,b.w*b.h)*.22)overlaps.push([a.label,b.label])}
                 const lum=rgb=>rgb.map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);
-                const light=root.querySelector('stop')?.getAttribute('stop-color')==='#e7f4fb';
-                const bg=light?[231,244,251]:[20,42,60]; const L=lum(bg);
+                const light=/hero-light(?:-static)?\.svg$/.test(location.pathname);
+                const bg=light?[246,233,223]:[52,38,35]; const L=lum(bg);
                 const lowContrast=texts.flatMap(t=>{const rgb=t.fill.match(/\d+/g)?.slice(0,3).map(Number);if(!rgb||rgb.length!==3)return [];const l=lum(rgb),ratio=(Math.max(l,L)+.05)/(Math.min(l,L)+.05);return ratio<4.5?[{label:t.label,ratio:Math.round(ratio*100)/100}]:[]});
                 return {outside,overlaps,lowContrast,minFont:Math.min(...texts.map(t=>t.font)),width:box.width}
             }""")
