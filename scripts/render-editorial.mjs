@@ -9,37 +9,59 @@ function build(icons,evidence){
  const svg=(w,h,title,body,defs="",still=false)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}"><title>${esc(title)}</title><defs><style>${css}${still?"*{animation:none!important;transition:none!important}":""}</style>${defs}</defs>${body}</svg>\n`;
  const pair=(name,w,h,title,body,defs="")=>{out[name+".svg"]=svg(w,h,title,body,defs);out[name+"-static.svg"]=svg(w,h,title,body,defs,true);};
  const grad=(id,a,b,c)=>`<linearGradient id="${id}" x1="0" y1="1" x2="1" y2="0"><stop stop-color="${a}"/><stop offset=".53" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient>`;
- // A ribbon is a projected parametric loop, not a generic circuit grid.
- function ribbon(light){
-   const colors=light?["#763322","#b75543","#732a1c"]:["#c56b56","#ff8b69","#ffe2ba"];
-   let ribbons="";
-   for(let j=0;j<34;j++){
-     let d="";
-     for(let i=0;i<=150;i++){
-       const a=(i/150)*Math.PI*2;
-       const x=533+(129+j*1.30)*Math.cos(a)+43*Math.sin(2*a+.25+j*.020);
-       const y=147+(77+j*.72)*Math.sin(a)-42*Math.cos(2*a-.63+j*.028);
-       d+=`${i?"L":"M"}${x.toFixed(1)} ${y.toFixed(1)}`;
-     }
-     ribbons+=`<path d="${d}" fill="none" stroke="url(#ribbon)" stroke-width="${j%6===0?2.1:.9}" opacity="${(.19+j*.017).toFixed(2)}"/>`;
-     if(j%6===0)ribbons+=`<path d="${d}" fill="none" stroke="${colors[2]}" stroke-width="2.1" class="sweep" style="animation-delay:${j*19}ms"/>`;
-   }
-   return ribbons;
- }
+ const circuitMotion=`
+ .circuit{fill:none;stroke-linecap:round;stroke-dasharray:8 16;opacity:0;animation:flow-signal 3.85s linear 1 both}
+ .reverse{animation-name:flow-reverse;animation-duration:4.25s}
+ .pulse{animation:node-pulse 4.1s ease-in-out 1 both}
+ .orbiter{transform-origin:550px 149px;animation:orbit-rf 4.7s cubic-bezier(.32,.02,.3,1) 1 both}
+ .station{animation:station-light .88s ease-out 1 both}
+ .handoff{fill:none;stroke-linecap:round;stroke-dasharray:7 15;opacity:0;animation:handoff-signal .76s linear 1 both}
+ @keyframes flow-signal{0%{stroke-dashoffset:0;opacity:0}12%,82%{opacity:.93}100%{stroke-dashoffset:-96;opacity:0}}
+ @keyframes flow-reverse{0%{stroke-dashoffset:-96;opacity:0}14%,84%{opacity:.84}100%{stroke-dashoffset:0;opacity:0}}
+ @keyframes node-pulse{0%,100%{opacity:.69}25%,66%{opacity:1}43%{opacity:.46}}
+ @keyframes orbit-rf{from{transform:rotate(-75deg)}to{transform:rotate(0deg)}}
+ @keyframes station-light{0%,100%{fill-opacity:0}48%{fill-opacity:.25}}
+ @keyframes handoff-signal{0%{stroke-dashoffset:22;opacity:0}14%,78%{opacity:1}100%{stroke-dashoffset:-44;opacity:0}}
+ `.trim();
+ // The original PR’s RF hub: six traces, staggered signal directions and paired satellites.
  for(const light of [false,true]){
    const ink=light?"#2c1a17":C.ink, muted=light?"#63433b":C.muted, accent=light?"#873528":C.cyan;
-   const defs=`${grad("ribbon",light?"#9d372a":"#923a34",light?"#c45644":"#fa805f",light?"#723a2f":"#f8d4ac")}<linearGradient id="paper" x2="1" y2="1"><stop stop-color="${light?"#f6e3d4":"#261915"}"/><stop offset="1" stop-color="${light?"#f8f0e5":"#11100f"}"/></linearGradient><radialGradient id="halo"><stop stop-color="${light?"#e9ad94":"#a65846"}" stop-opacity=".52"/><stop offset="1" stop-color="${light?"#f7e6da":"#291915"}" stop-opacity="0"/></radialGradient><clipPath id="crop"><rect width="720" height="300" rx="13"/></clipPath><linearGradient id="fade"><stop stop-color="${light?"#f6e9df":"#241715"}"/><stop offset="1" stop-color="${light?"#f6e9df":"#241715"}" stop-opacity="0"/></linearGradient>`;
-   let body=`<rect width="720" height="300" rx="13" fill="url(#paper)"/><g clip-path="url(#crop)"><ellipse cx="560" cy="147" rx="260" ry="190" fill="url(#halo)"/>${ribbon(light)}<rect width="430" height="300" fill="url(#fade)"/><path d="M28 48H103M28 260H692" stroke="${accent}" stroke-opacity=".48"/><circle cx="29" cy="48" r="3" fill="${accent}"/><circle cx="691" cy="260" r="3" fill="${accent}"/>`;
-   body+=mono(29,33,"INDEPENDENT DEVELOPER",13,accent)+t(25,128,"RiverFlow.",71,ink,850,'letter-spacing="-4"')+t(29,178,"Software with purpose.",24,ink,640)+t(29,212,"Full stack · AI · Automation",19,muted,600)+mono(29,279,"CODE / DESIGN / AUTOMATE",12,muted)+mono(691,279,"01 / RF",12,muted,'text-anchor="end"')+"</g>";
-   pair(light?"hero-light":"hero",720,300,"RiverFlow — software engineering, AI systems and automation; luminous data ribbon.",body,defs);
+   const wire=light?"#87554a":"#a9695c", signal=light?"#a73527":"#ff997c", second=light?"#246760":"#81dfcb";
+   const defs=`<style>${circuitMotion}</style>${grad("paper",light?"#f5e3d4":"#291c18",light?"#f8efe4":"#231816",light?"#e9cec1":"#141110")}<radialGradient id="halo"><stop stop-color="${signal}" stop-opacity=".23"/><stop offset="1" stop-color="${signal}" stop-opacity="0"/></radialGradient><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="${wire}" stroke-opacity=".14"/></pattern><clipPath id="crop"><rect width="720" height="300" rx="13"/></clipPath>`;
+   const streams=[
+     ["M392 66H435Q461 66 461 91V100Q461 126 505 126",392,66],
+     ["M394 149H501",394,149],
+     ["M392 232H435Q461 232 461 207V198Q461 172 505 172",392,232],
+     ["M595 126H624Q645 126 645 103V66H687",687,66],
+     ["M599 149H687",687,149],
+     ["M595 172H624Q645 172 645 196V232H687",687,232],
+   ];
+   let body=`<rect width="720" height="300" rx="13" fill="url(#paper)"/><g clip-path="url(#crop)"><rect x="362" width="358" height="300" fill="url(#grid)"/><ellipse cx="550" cy="149" rx="144" ry="126" fill="url(#halo)"/><g fill="none" stroke="${wire}"><circle cx="550" cy="149" r="87" stroke-opacity=".62"/><circle cx="550" cy="149" r="69" stroke-dasharray="2 6" stroke-opacity=".62"/>`;
+   for(const [d] of streams) body+=`<path d="${d}" stroke-width="1.5" stroke-opacity=".65"/>`;
+   body+=`</g>`;
+   streams.forEach(([d,x,y],i)=>{
+     const col=i%2?second:signal;
+     body+=`<path d="${d}" class="circuit${i%2?" reverse":""}" stroke="${col}" stroke-width="2.3"/><circle cx="${x}" cy="${y}" r="3.7" fill="${col}" class="pulse" style="animation-delay:${i*70}ms"/>`;
+   });
+   body+=`<g class="orbiter"><circle cx="550" cy="62" r="5" fill="${signal}"/><circle cx="550" cy="236" r="4" fill="${second}"/></g><circle cx="550" cy="149" r="49" fill="${light?"#f6e5d5":"#2e201d"}" stroke="${signal}" stroke-width="1.3"/>${t(550,161,"RF",34,ink,830,'text-anchor="middle" letter-spacing="-1.5"')}${mono(550,257,"CONNECTED SYSTEMS",12,muted,'text-anchor="middle"')}<path d="M28 48H103M28 266H692" stroke="${accent}" stroke-opacity=".48"/><circle cx="29" cy="48" r="3" fill="${accent}"/><circle cx="691" cy="266" r="3" fill="${accent}"/>`;
+   body+=mono(29,33,"INDEPENDENT DEVELOPER",13,accent)+t(25,128,"RiverFlow.",71,ink,850,'letter-spacing="-4"')+t(29,178,"Software with purpose.",24,ink,640)+t(29,212,"Full stack · AI · Automation",19,muted,600)+mono(29,286,"CODE / DESIGN / AUTOMATE",12,muted)+mono(691,286,"01 / RF",12,muted,'text-anchor="end"')+"</g>";
+   pair(light?"hero-light":"hero",720,300,"RiverFlow — software engineering, AI systems and automation; an RF monogram connected by data streams.",body,defs);
  }
- // Featured project: editorial typography and an explicitly conceptual layered document artwork.
+ // The four stations from PR #1, now tied to the actual SDD project rather than a separate section.
  {
-  const defs=`${grad("feature","#221715","#3a2723","#161413")}<linearGradient id="sheet" x2="1" y2="1"><stop stop-color="#fff0de"/><stop offset="1" stop-color="#dba08a"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="11" stdDeviation="10" flood-color="#050510" flood-opacity=".45"/></filter><clipPath id="clip"><rect width="720" height="238" rx="12"/></clipPath>`;
-  let papers="";
-  for(let i=0;i<3;i++){let x=440+i*30,y=40+i*25;papers+=`<g transform="translate(${x} ${y}) rotate(${i*4-8} 75 65)" filter="url(#shadow)"><rect width="148" height="125" rx="8" fill="${i===2?"url(#sheet)":i===1?"#975e50":"#603d3b"}"/><path d="M15 21H54M15 41H126M15 56H112M15 71H120M15 86H91" stroke="${i===2?"#703e32":"#e5a895"}" stroke-width="${i===2?4:3}" stroke-opacity=".75" stroke-linecap="round"/><rect x="15" y="99" width="12" height="12" rx="3" fill="${i===2?"#36565e":"#91e5ec"}"/><path d="M18 105l3 3 5-6" fill="none" stroke="#fff" stroke-width="1.5"/></g>`}
-  let body=`<rect width="720" height="238" rx="12" fill="url(#feature)"/><g clip-path="url(#clip)"><ellipse cx="554" cy="111" rx="160" ry="100" fill="#9b87e9" opacity=".09"/>${papers}<path d="M427 202C506 227 590 219 689 184" fill="none" stroke="#6c6590" stroke-width="2"/><path d="M427 202C506 227 590 219 689 184" fill="none" stroke="#91e5ec" stroke-width="3" class="sweep"/>${mono(28,32,"01 / FEATURED OPEN SOURCE",14,C.violet)}${t(27,88,"SDD",53,C.ink,820,'letter-spacing="-2"')}${t(27,132,"Workflow Kit",39,C.ink,730,'letter-spacing="-1"')}${t(29,166,"From requirements to evidence.",20,C.muted,500)}${mono(29,210,"SPEC → PLAN → TASKS → VERIFY",14,C.cyan)}</g>`;
-  pair("sdd-feature",720,238,"SDD Workflow Kit. Conceptual document artwork: specification, plan, tasks and verification.",body,defs);
+  const defs=`<style>${circuitMotion}</style>${grad("feature","#271b18","#392823","#191512")}<pattern id="panel-grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#ffc4a2" stroke-opacity=".12"/></pattern>`;
+  const stages=[["01","SPEC"],["02","PLAN"],["03","TASKS"],["04","VERIFY"]];
+  const points=[[452,86],[619,86],[619,169],[452,169]], connectors=["M507 86H564","M619 112V143","M564 169H507"];
+  let pipeline=`<rect x="377" y="20" width="321" height="198" rx="10" fill="#241a17" stroke="#80564c"/><rect x="378" y="21" width="319" height="196" rx="9" fill="url(#panel-grid)"/>${mono(395,43,"ENGINEERING PIPELINE",12,C.cyan)}`;
+  connectors.forEach((d,i)=>{
+    pipeline+=`<path d="${d}" fill="none" stroke="#946a5d" stroke-width="2"/><path d="${d}" class="handoff" style="animation-delay:${700+i*860}ms" stroke="#ffc4a2" stroke-width="3"/>`;
+  });
+  stages.forEach(([n,label],i)=>{
+    const [x,y]=points[i];
+    pipeline+=`<rect x="${x-55}" y="${y-25}" width="110" height="50" rx="7" fill="#362620" stroke="#a57265"/><rect x="${x-55}" y="${y-25}" width="110" height="50" rx="7" fill="#ff9f80" fill-opacity="0" class="station" style="animation-delay:${160+i*860}ms"/>${mono(x-43,y-6,n,11,C.violet)}${t(x-43,y+14,label,22,C.ink,760)}`;
+  });
+  let body=`<rect width="720" height="238" rx="12" fill="url(#feature)"/>${pipeline}${mono(28,32,"01 / FEATURED OPEN SOURCE",14,C.violet)}${t(27,88,"SDD",53,C.ink,820,'letter-spacing="-2"')}${t(27,132,"Workflow Kit",39,C.ink,730,'letter-spacing="-1"')}${t(29,166,"From requirements to evidence.",20,C.muted,500)}`;
+  pair("sdd-feature",720,238,"SDD Workflow Kit. Conceptual pipeline from specification through planning and tasks to verification.",body,defs);
  }
  const data=Object.fromEntries(Object.entries(evidence).map(([k,s])=>[k,s.match(/<image href="(data:image\/[^"]+)"/)[1]]));
  function crop(id,src,x,y,w,h,box,iw,ih){return `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="${box}" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="${src}" x="0" y="0" width="${iw}" height="${ih}"/></svg>`;}
