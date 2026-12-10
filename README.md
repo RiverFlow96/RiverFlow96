@@ -20,6 +20,7 @@ Open to remote opportunities, freelance work and technical collaboration.
 <a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/sdd-feature-static.svg" /><img src="./assets/editorial/sdd-feature.svg" width="720" alt="SDD Workflow Kit — conceptual pipeline from specification through planning and tasks to verification." /></picture></a>
 
 **[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)** — Open-source tooling for coding agents, with approval gates and verifiable handoffs. [Methodology](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md)
+**Workflow:** Specification → Plan → Tasks → Verification.
 
 <p align="center">
   <a href="https://github.com/RiverFlow96/FullStack-TodoList"><img src="./assets/editorial/todo-card-static.svg" width="350" alt="FullStack TodoList — genuine cropped task manager and assistant controls." /></a>

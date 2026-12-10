@@ -58,7 +58,7 @@ function build(icons,evidence){
   });
   stages.forEach(([n,label],i)=>{
     const [x,y]=points[i];
-    pipeline+=`<rect x="${x-55}" y="${y-25}" width="110" height="50" rx="7" fill="#362620" stroke="#a57265"/><rect x="${x-55}" y="${y-25}" width="110" height="50" rx="7" fill="#ff9f80" fill-opacity="0" class="station" style="animation-delay:${160+i*860}ms"/>${mono(x-43,y-6,n,11,C.violet)}${t(x-43,y+14,label,22,C.ink,760)}`;
+    pipeline+=`<rect x="${x-55}" y="${y-25}" width="110" height="50" rx="7" fill="#362620" stroke="#a57265"/><rect x="${x-55}" y="${y-25}" width="110" height="50" rx="7" fill="#ff9f80" fill-opacity="0" class="station" style="animation-delay:${160+i*860}ms"/>${mono(x-43,y-10,n,11,C.violet)}${t(x-43,y+14,label,22,C.ink,760)}`;
   });
   let body=`<rect width="720" height="238" rx="12" fill="url(#feature)"/>${pipeline}${mono(28,32,"01 / FEATURED OPEN SOURCE",14,C.violet)}${t(27,88,"SDD",53,C.ink,820,'letter-spacing="-2"')}${t(27,132,"Workflow Kit",39,C.ink,730,'letter-spacing="-1"')}${t(29,166,"From requirements to evidence.",20,C.muted,500)}`;
   pair("sdd-feature",720,238,"SDD Workflow Kit. Conceptual pipeline from specification through planning and tasks to verification.",body,defs);
