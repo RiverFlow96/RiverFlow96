@@ -1,0 +1,16 @@
+# RiverFlow V4.1 — creative refinement
+
+## Visual alternatives
+Three Chromium-rendered exploratory layouts were produced in the local sandbox and inspected before selection: **A / Current** (editorial, asymmetric hero, flowing data), **B / Atlas** (architecture-first, central diagram), and **C / Studio** (light editorial, typographic monogram). Current was selected: it makes professional proof visible earlier while preserving the distinctive motion metaphor. Atlas prioritizes tools over work; Studio gives too little emphasis to software-system motion. Mockups are exploratory HTML layouts, not claims of GitHub rendering; final assets are tested separately.
+
+## Art direction
+Layered gradients, asymmetrical high-impact type, clipped data currents, static particles and a monogram. The visual narrative proceeds from identity to work, then four technology layers, delivery, authentic contribution activity and a concise closing composition.
+
+## Project evidence
+TodoList source blob cfeaf3cfa4e10eec976307a3341d30d21b15d8e0 is identical in the original project and public portfolio. Its empty canvas is avoided by framing distinct toolbar, task card and assistant-control crops, explicitly labeled as cropped details. No added tasks or UI. FreeMarket screenshot copied from public PortFolio/frontend/public/Ecommerce-Screenshot.png (blob df7051b6b9ea07b6007aef483a7efe5a20c9cf5e). UML original PNG (blob 7f36be2d28a196eca7537920084a1e1c5617614b) is framed and scaled, not altered. SDD visualization is a conceptual depiction of the published methodology, not a screenshot. Layout is two pairs of inline linked plates, with text summaries and real source links; wraps naturally on mobile, no fixed-width HTML table.
+
+## Motion
+GitHub does not expose reliable scroll-triggering or author-controlled playback in Markdown. Under WCAG 2.2.2, auto-started moving content lasting >5 seconds needs pause/stop/hide; reduced motion alone is insufficient. See https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html and https://primer.style/accessibility/design-guidance/motion-and-animation/. The motion system uses finite (<5 s including delays) path traversal, node border reception and core expansion, and a data-stream reveal; durable static states express motion through geometry. Explicit static picture sources remain available. Local raw SVG links let visitors reopen individual motion plates after reaching lower sections; actual raw-link handling depends on GitHub/browser, and does not constitute scroll-triggered animation.
+
+## QA
+Existing workflow extended (not replaced) to include the exact V4 baseline commit, source bounds / overlap checks in Chromium, contrast estimates against the panel background (not full WCAG compliance), external URL status probes and before/after image comparisons. Network access through the initial public web tool failed for all four external links; CI reports its own actual status. HTTP success is not a full functional smoke test, and auth blocks do not prove that a link is broken. Contribution data are derived from existing snk output; animated and static versions remain reproducible and staged together. The visible chart no longer uses the snake. All originals remain versioned.
