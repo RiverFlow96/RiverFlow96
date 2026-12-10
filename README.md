@@ -2,7 +2,10 @@
 
 **Full-stack developer · AI integration · Workflow automation**
 
-<img src="./assets/motion/hero.svg" width="720" alt="RiverFlow — Engineering in Motion: data currents meet at the RF monogram." />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/motion/hero-light.svg" />
+  <img src="./assets/motion/hero.svg" width="720" alt="RiverFlow — Engineering in Motion: data currents meet at the RF monogram." />
+</picture>
 
 I build web applications and connect software, AI models and tools into maintainable systems. I'm studying Computer Science Engineering and have approximately four years of hands-on development experience.
 
