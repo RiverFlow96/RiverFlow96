@@ -29,7 +29,7 @@ Reference galleries: [Animation and other categories](https://github.com/nitr0yu
 
 ## Implementation and constraints
 
-- New hero with animated waves, terminal cursor and staggered status lights; 16 skill tiles with independently staggered motion, category scanlines and eight actual Simple Icons paths (others use labeled symbols). Technology names remain accessible in plain text.
+- New hero with animated waves, terminal cursor and staggered status lights; 16 skill tiles with independently staggered motion, category scanlines and 14 actual Simple Icons paths (OpenAI and REST use labeled symbols). Technology names remain accessible in plain text.
 - Four original project illustrations with animated connectors, progress, checkmarks, product controls and class relationships; they are not app screenshots.
 - Animated system architecture, existing pipeline, animated contact banner, and typing widget.
 - Contribution snake uses Platane/snk pinned to a verified v3 commit. Workflow is scoped to main, uses the standard GitHub token and commits only the generated SVG. First refresh must succeed after merge; placeholder explicitly indicates pending status. No fabricated contribution data.
