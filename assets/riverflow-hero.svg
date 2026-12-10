@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+<title id="title">RiverFlow — Yordany Almeda</title><desc id="desc">Full-stack development, AI engineering and automation. Animated data streams flow through a network.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101f32"/><stop offset="1" stop-color="#070f1d"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#14b8a6" stop-opacity=".22"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7293b6" stroke-opacity=".085"/></pattern>
+<style>
+.stream{stroke-dasharray:8 16;animation:flow 4s linear infinite}.stream.slow{animation-duration:7s;animation-direction:reverse}.pulse{animation:pulse 3s ease-in-out infinite}.pulse.late{animation-delay:-1.5s}.orbit{transform-origin:765px 160px;animation:orbit 22s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-96}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}@keyframes orbit{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.stream,.pulse,.orbit{animation:none}}
+</style>
+</defs>
+<rect x="1" y="1" width="958" height="318" rx="20" fill="url(#bg)" stroke="#284157"/>
+<rect x="2" y="2" width="956" height="316" rx="19" fill="url(#grid)"/>
+<ellipse cx="766" cy="160" rx="190" ry="150" fill="url(#halo)"/>
+<path d="M44 26H165" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+<circle cx="50" cy="53" r="4" fill="#5eead4" class="pulse"/>
+<text x="64" y="57" fill="#9cb0c9" font-size="12" letter-spacing="2">RIVERFLOW / DEVELOPER PROFILE</text>
+<text x="44" y="264" fill="#9cb0c9" font-size="13" letter-spacing="1">DESIGN. BUILD. AUTOMATE.</text>
+<text x="44" y="287" fill="#5eead4" font-size="12">SOFTWARE ENGINEERING  /  SYSTEMS THINKING</text>
+</g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="40" y="120" font-size="48" font-weight="750" fill="#f1f5f9" letter-spacing="-2">Yordany Almeda</text>
+<text x="44" y="174" font-size="39" font-weight="700" fill="url(#accent)" letter-spacing="-1">RiverFlow</text>
+<text x="44" y="211" font-size="17" fill="#c4d4e6">Full Stack Developer · AI Engineering · Automation</text>
+</g>
+<g fill="none" stroke-linecap="round">
+<circle cx="765" cy="160" r="104" stroke="#29445a"/>
+<circle cx="765" cy="160" r="80" stroke="#325568" stroke-dasharray="2 9"/>
+<circle cx="765" cy="160" r="54" fill="#0d2332" stroke="#5eead4" stroke-width="1.5"/>
+<path d="M578 65H650Q680 65 680 95V107Q680 130 711 130M578 160H711M578 255H650Q680 255 680 225V213Q680 190 711 190M819 130H854Q878 130 878 98V65H920M819 160H920M819 190H854Q878 190 878 222V255H920" stroke="#315268" stroke-width="2"/>
+<path class="stream" d="M578 65H650Q680 65 680 95V107Q680 130 711 130M578 160H711M819 190H854Q878 190 878 222V255H920" stroke="#5eead4" stroke-width="2"/>
+<path class="stream slow" d="M578 255H650Q680 255 680 225V213Q680 190 711 190M819 130H854Q878 130 878 98V65H920M819 160H920" stroke="#60a5fa" stroke-width="2"/>
+<g class="orbit"><circle cx="765" cy="56" r="5" fill="#5eead4"/><circle cx="765" cy="264" r="4" fill="#60a5fa"/></g>
+</g>
+<g fill="#5eead4" class="pulse"><circle cx="578" cy="65" r="4"/><circle cx="920" cy="160" r="4"/><circle cx="578" cy="255" r="4"/></g><g fill="#60a5fa" class="pulse late"><circle cx="920" cy="65" r="4"/><circle cx="578" cy="160" r="4"/><circle cx="920" cy="255" r="4"/></g>
+<text x="765" y="171" text-anchor="middle" font-size="33" font-weight="800" font-family="system-ui, sans-serif" fill="#f1f5f9">RF</text>
+<text x="765" y="301" text-anchor="middle" font-family="monospace" font-size="10" letter-spacing="3" fill="#8fa7be">CONNECTED SYSTEMS</text>
+</svg>
