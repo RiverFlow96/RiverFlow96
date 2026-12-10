@@ -9,9 +9,9 @@
 
 **Full-stack developer · AI integration · Workflow automation**
 
-I build web applications and connect software, AI models and tools into maintainable systems. Computer Science Engineering student with approximately four years of hands-on development experience.
+I connect web applications, APIs and AI workflows. I study Computer Science Engineering, and the demos, code and design decisions below show how I work.
 
-[Portfolio ↗](https://portfolio-p6iv.onrender.com/) &nbsp; · &nbsp; [LinkedIn ↗](https://linkedin.com/in/riverflow96) &nbsp; · &nbsp; [Repositories ↗](https://github.com/RiverFlow96?tab=repositories)
+[Portfolio](https://portfolio-p6iv.onrender.com/) &nbsp; · &nbsp; [LinkedIn](https://linkedin.com/in/riverflow96) &nbsp; · &nbsp; [Repositories](https://github.com/RiverFlow96?tab=repositories)
 
 Open to remote opportunities, freelance work and technical collaboration.
 
@@ -19,16 +19,16 @@ Open to remote opportunities, freelance work and technical collaboration.
 
 <a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/sdd-feature-static.svg" /><img src="./assets/editorial/sdd-feature.svg" width="720" alt="SDD Workflow Kit — conceptual specification and verification artwork, based on its published methodology." /></picture></a>
 
-**[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)** — Specification-driven development for coding agents, with approval gates, task dependencies and verification evidence. [Methodology ↗](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md)
+**[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)** — Open-source tooling for coding agents, with approval gates and verifiable handoffs. [Methodology](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md)
 
 <p align="center">
   <a href="https://github.com/RiverFlow96/FullStack-TodoList"><img src="./assets/editorial/todo-card-static.svg" width="350" alt="FullStack TodoList — genuine cropped task manager and assistant controls." /></a>
   <a href="https://github.com/RiverFlow96/FreeMarket"><img src="./assets/editorial/market-card-static.svg" width="350" alt="FreeMarket — genuine cropped marketplace landing page." /></a>
 </p>
 
-**[FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)** — Task management with JWT and AI suggestions. [Demo ↗](https://fullstack-todolist.pages.dev/)
+**[FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)** — Task management with JWT and AI suggestions. [Demo](https://fullstack-todolist.pages.dev/)
 
-**[FreeMarket](https://github.com/RiverFlow96/FreeMarket)** — Commerce application with buyer and seller flows. [Demo ↗](https://freemarket-7vy.pages.dev/)
+**[FreeMarket](https://github.com/RiverFlow96/FreeMarket)** — Commerce application with buyer and seller flows. [Demo](https://freemarket-7vy.pages.dev/)
 
 <a href="https://github.com/RiverFlow96/uml-generator"><img src="./assets/editorial/uml-card-static.svg" width="720" alt="UML Generator — original generated class diagram, framed without changing its content." /></a>
 
@@ -41,7 +41,7 @@ Open to remote opportunities, freelance work and technical collaboration.
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/stack-2-static.svg" /><img src="./assets/editorial/stack-2.svg" width="350" alt="Systems layer: OpenAI, Gemini, MCP, n8n, Supabase, Docker, Linux and GitHub Actions." /></picture>
 </p>
 
-I favor specification-driven engineering: clarify the problem, define acceptance criteria, implement within scope and verify the results. The technology constellations represent areas of work, not live telemetry.
+I use these tools to ship web products and connect AI workflows. The two maps show areas of work, not live telemetry.
 
 ## Contribution flow
 
@@ -55,4 +55,4 @@ I favor specification-driven engineering: clarify the problem, define acceptance
 
 ## Let's build something useful.
 
-[Portfolio ↗](https://portfolio-p6iv.onrender.com/) · [LinkedIn ↗](https://linkedin.com/in/riverflow96) · [GitHub ↗](https://github.com/RiverFlow96)
+[Portfolio](https://portfolio-p6iv.onrender.com/) · [LinkedIn](https://linkedin.com/in/riverflow96) · [GitHub](https://github.com/RiverFlow96)

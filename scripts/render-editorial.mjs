@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 function build(icons,evidence){
  const out={};
- const C={ink:"#f5f2ea",muted:"#b5bfd3",cyan:"#91e5ec",violet:"#b9a8ff",dark:"#10111c",line:"#424459"};
+ const C={ink:"#f5eee3",muted:"#d6c1b7",cyan:"#ffc4a2",violet:"#ff8876",dark:"#1a1413",line:"#574745"};
  const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
  const t=(x,y,s,z=22,c=C.ink,weight=600,extra="")=>`<text x="${x}" y="${y}" fill="${c}" font-size="${z}" font-weight="${weight}" ${extra}>${esc(s)}</text>`;
  const mono=(x,y,s,z=15,c=C.muted,extra="")=>t(x,y,s,z,c,600,`class="mono" ${extra}`);
@@ -11,14 +11,14 @@ function build(icons,evidence){
  const grad=(id,a,b,c)=>`<linearGradient id="${id}" x1="0" y1="1" x2="1" y2="0"><stop stop-color="${a}"/><stop offset=".53" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient>`;
  // A ribbon is a projected parametric loop, not a generic circuit grid.
  function ribbon(light){
-   const colors=light?["#6854a8","#245d83","#087c81"]:["#8a6dff","#68d8e8","#ebe3ff"];
+   const colors=light?["#763322","#b75543","#732a1c"]:["#c56b56","#ff8b69","#ffe2ba"];
    let ribbons="";
    for(let j=0;j<34;j++){
      let d="";
      for(let i=0;i<=150;i++){
        const a=(i/150)*Math.PI*2;
-       const x=558+ (136+j*1.08)*Math.cos(a)+23*Math.cos(2*a+0.15+j*.034);
-       const y=141+ (71+j*.62)*Math.sin(a)+28*Math.sin(2*a+0.65+j*.022);
+       const x=533+(129+j*1.30)*Math.cos(a)+43*Math.sin(2*a+.25+j*.020);
+       const y=147+(77+j*.72)*Math.sin(a)-42*Math.cos(2*a-.63+j*.028);
        d+=`${i?"L":"M"}${x.toFixed(1)} ${y.toFixed(1)}`;
      }
      ribbons+=`<path d="${d}" fill="none" stroke="url(#ribbon)" stroke-width="${j%6===0?2.1:.9}" opacity="${(.19+j*.017).toFixed(2)}"/>`;
@@ -27,17 +27,17 @@ function build(icons,evidence){
    return ribbons;
  }
  for(const light of [false,true]){
-   const ink=light?"#20213a":C.ink, muted=light?"#47516b":C.muted, accent=light?"#234d75":C.cyan;
-   const defs=`${grad("ribbon",light?"#5e47a5":"#6852df",light?"#287b9c":"#a5f0ed",light?"#0b717c":"#c5a8ff")}<linearGradient id="paper" x2="1" y2="1"><stop stop-color="${light?"#e7f4fb":"#131a31"}"/><stop offset="1" stop-color="${light?"#f7f2eb":"#0a0b15"}"/></linearGradient><radialGradient id="halo"><stop stop-color="${light?"#b4a1dc":"#5b4dba"}" stop-opacity=".52"/><stop offset="1" stop-color="${light?"#e7f4fb":"#10111c"}" stop-opacity="0"/></radialGradient><clipPath id="crop"><rect width="720" height="300" rx="13"/></clipPath><linearGradient id="fade"><stop stop-color="${light?"#eef5f7":"#111525"}"/><stop offset="1" stop-color="${light?"#eef5f7":"#111525"}" stop-opacity="0"/></linearGradient>`;
+   const ink=light?"#2c1a17":C.ink, muted=light?"#63433b":C.muted, accent=light?"#873528":C.cyan;
+   const defs=`${grad("ribbon",light?"#9d372a":"#923a34",light?"#c45644":"#fa805f",light?"#723a2f":"#f8d4ac")}<linearGradient id="paper" x2="1" y2="1"><stop stop-color="${light?"#f6e3d4":"#261915"}"/><stop offset="1" stop-color="${light?"#f8f0e5":"#11100f"}"/></linearGradient><radialGradient id="halo"><stop stop-color="${light?"#e9ad94":"#a65846"}" stop-opacity=".52"/><stop offset="1" stop-color="${light?"#f7e6da":"#291915"}" stop-opacity="0"/></radialGradient><clipPath id="crop"><rect width="720" height="300" rx="13"/></clipPath><linearGradient id="fade"><stop stop-color="${light?"#f6e9df":"#241715"}"/><stop offset="1" stop-color="${light?"#f6e9df":"#241715"}" stop-opacity="0"/></linearGradient>`;
    let body=`<rect width="720" height="300" rx="13" fill="url(#paper)"/><g clip-path="url(#crop)"><ellipse cx="560" cy="147" rx="260" ry="190" fill="url(#halo)"/>${ribbon(light)}<rect width="430" height="300" fill="url(#fade)"/><path d="M28 48H103M28 260H692" stroke="${accent}" stroke-opacity=".48"/><circle cx="29" cy="48" r="3" fill="${accent}"/><circle cx="691" cy="260" r="3" fill="${accent}"/>`;
-   body+=mono(29,33,"INDEPENDENT DEVELOPER",13,accent)+t(25,128,"RiverFlow.",71,ink,850,'letter-spacing="-4"')+t(29,166,"Software engineering",24,ink,640)+t(29,197,"AI systems & automation",24,ink,640)+mono(29,279,"BUILD • CONNECT • AUTOMATE",12,muted)+mono(691,279,"01 / RF",12,muted,'text-anchor="end"')+"</g>";
+   body+=mono(29,33,"INDEPENDENT DEVELOPER",13,accent)+t(25,128,"RiverFlow.",71,ink,850,'letter-spacing="-4"')+t(29,166,"Software with purpose.",24,ink,640)+t(29,197,"Full stack · AI · Automation",19,muted,600)+mono(29,279,"CODE / DESIGN / AUTOMATE",12,muted)+mono(691,279,"01 / RF",12,muted,'text-anchor="end"')+"</g>";
    pair(light?"hero-light":"hero",720,300,"RiverFlow — software engineering, AI systems and automation; luminous data ribbon.",body,defs);
  }
  // Featured project: editorial typography and an explicitly conceptual layered document artwork.
  {
-  const defs=`${grad("feature","#17152a","#252040","#111623")}<linearGradient id="sheet" x2="1" y2="1"><stop stop-color="#eae6fc"/><stop offset="1" stop-color="#b7a9ef"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="11" stdDeviation="10" flood-color="#050510" flood-opacity=".45"/></filter><clipPath id="clip"><rect width="720" height="238" rx="12"/></clipPath>`;
+  const defs=`${grad("feature","#221715","#3a2723","#161413")}<linearGradient id="sheet" x2="1" y2="1"><stop stop-color="#fff0de"/><stop offset="1" stop-color="#dba08a"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="11" stdDeviation="10" flood-color="#050510" flood-opacity=".45"/></filter><clipPath id="clip"><rect width="720" height="238" rx="12"/></clipPath>`;
   let papers="";
-  for(let i=0;i<3;i++){let x=440+i*30,y=40+i*25;papers+=`<g transform="translate(${x} ${y}) rotate(${i*4-8} 75 65)" filter="url(#shadow)"><rect width="148" height="125" rx="8" fill="${i===2?"url(#sheet)":i===1?"#5c548b":"#34324c"}"/><path d="M15 21H54M15 41H126M15 56H112M15 71H120M15 86H91" stroke="${i===2?"#504778":"#c4b5fd"}" stroke-width="${i===2?4:3}" stroke-opacity=".75" stroke-linecap="round"/><rect x="15" y="99" width="12" height="12" rx="3" fill="${i===2?"#36565e":"#91e5ec"}"/><path d="M18 105l3 3 5-6" fill="none" stroke="#fff" stroke-width="1.5"/></g>`}
+  for(let i=0;i<3;i++){let x=440+i*30,y=40+i*25;papers+=`<g transform="translate(${x} ${y}) rotate(${i*4-8} 75 65)" filter="url(#shadow)"><rect width="148" height="125" rx="8" fill="${i===2?"url(#sheet)":i===1?"#975e50":"#603d3b"}"/><path d="M15 21H54M15 41H126M15 56H112M15 71H120M15 86H91" stroke="${i===2?"#703e32":"#e5a895"}" stroke-width="${i===2?4:3}" stroke-opacity=".75" stroke-linecap="round"/><rect x="15" y="99" width="12" height="12" rx="3" fill="${i===2?"#36565e":"#91e5ec"}"/><path d="M18 105l3 3 5-6" fill="none" stroke="#fff" stroke-width="1.5"/></g>`}
   let body=`<rect width="720" height="238" rx="12" fill="url(#feature)"/><g clip-path="url(#clip)"><ellipse cx="554" cy="111" rx="160" ry="100" fill="#9b87e9" opacity=".09"/>${papers}<path d="M427 202C506 227 590 219 689 184" fill="none" stroke="#6c6590" stroke-width="2"/><path d="M427 202C506 227 590 219 689 184" fill="none" stroke="#91e5ec" stroke-width="3" class="sweep"/>${mono(28,32,"01 / FEATURED OPEN SOURCE",14,C.violet)}${t(27,88,"SDD",53,C.ink,820,'letter-spacing="-2"')}${t(27,132,"Workflow Kit",39,C.ink,730,'letter-spacing="-1"')}${t(29,166,"From requirements to evidence.",20,C.muted,500)}${mono(29,210,"SPEC → PLAN → TASKS → VERIFY",14,C.cyan)}</g>`;
   pair("sdd-feature",720,238,"SDD Workflow Kit. Conceptual document artwork: specification, plan, tasks and verification.",body,defs);
  }
@@ -61,8 +61,8 @@ function build(icons,evidence){
  }
  // Two open constellation plates, no boxed skill tiles.
  function constellation(name,heading,left,right,accent,accent2){
-   const defs=`${grad("p","#171828","#242039","#111522")}<radialGradient id="core"><stop stop-color="${accent}" stop-opacity=".19"/><stop offset="1" stop-color="${accent}" stop-opacity="0"/></radialGradient>`;
-   let body=`<rect width="484" height="328" rx="12" fill="url(#p)"/><ellipse cx="242" cy="176" rx="120" ry="152" fill="url(#core)"/>${mono(20,28,heading,14,accent)}<path d="M242 52C195 103 288 132 242 175S195 247 242 296" fill="none" stroke="#777498" stroke-opacity=".48" stroke-width="2"/><path d="M242 52C195 103 288 132 242 175S195 247 242 296" fill="none" stroke="${accent}" stroke-width="3" class="sweep"/>`;
+   const defs=`${grad("p","#201817","#322623","#161413")}<radialGradient id="core"><stop stop-color="${accent}" stop-opacity=".19"/><stop offset="1" stop-color="${accent}" stop-opacity="0"/></radialGradient>`;
+   let body=`<rect width="484" height="328" rx="12" fill="url(#p)"/><ellipse cx="242" cy="176" rx="120" ry="152" fill="url(#core)"/>${mono(20,28,heading,14,accent)}<path d="M242 52C195 103 288 132 242 175S195 247 242 296" fill="none" stroke="#9c726b" stroke-opacity=".48" stroke-width="2"/><path d="M242 52C195 103 288 132 242 175S195 247 242 296" fill="none" stroke="${accent}" stroke-width="3" class="sweep"/>`;
    const y0=96,step=55;
    for(const [side,items,col] of [[0,left,accent],[1,right,accent2]]){
      body+=mono(side?268:20,55,items[0],13,col);
