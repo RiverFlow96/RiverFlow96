@@ -1,5 +1,8 @@
 """Render actual repository README files using a documented GitHub-like browser approximation."""
 import argparse, io, json, os, xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 from pathlib import Path
 from urllib.parse import urlparse, unquote
 from html.parser import HTMLParser
@@ -42,7 +45,7 @@ def source_checks(root, body):
     for url in parser.links:
         assert url, "Empty link"
         if not urlparse(url).scheme and not url.startswith("#"):
-            assert (root / unquote(url.split("#")[0])).exists(), url
+            assert (root / unquote(urlparse(url).path)).exists(), url
         else:
             assert url.startswith(("https://", "#")), url
 
@@ -80,6 +83,7 @@ def make_comparison(a, b, out, width):
 def main():
     cli=argparse.ArgumentParser()
     cli.add_argument("--base", type=Path)
+    cli.add_argument("--v4", type=Path)
     cli.add_argument("--out", type=Path, default=Path("visual-evidence"))
     args=cli.parse_args()
     root=Path.cwd().resolve()
@@ -87,9 +91,45 @@ def main():
     html,body=render_html(root)
     source_checks(root,body)
     report={"engine":"Chromium via Playwright; local approximation, not github.com renderer","checks":[],"external_requests_blocked":True}
+    urls=["https://portfolio-p6iv.onrender.com/","https://fullstack-todolist.pages.dev/","https://freemarket-7vy.pages.dev/","https://linkedin.com/in/riverflow96"]
+    def probe(url):
+        try:
+            with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0 RiverFlow profile link check"}),timeout=12) as response:
+                return {"url":url,"status":response.status,"final":response.geturl(),"result":"reachable" if response.status<400 else "unverified"}
+        except HTTPError as error:
+            return {"url":url,"status":error.code,"result":"blocked_or_auth" if error.code in (401,403,429,999) else "http_error"}
+        except Exception as error:
+            return {"url":url,"result":"unverified","error":str(error)}
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        report["external_links"]=list(executor.map(probe,urls))
+    print("External links:", json.dumps(report["external_links"]))
     with sync_playwright() as p:
         browser=p.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or None,args=["--no-sandbox"])
-        for variant,path in (("before",args.base),("after",root)):
+        # Check actual SVG text geometry in Chromium at intrinsic size. Screen content in
+        # embedded authentic PNGs is evidence, not re-authored UI text.
+        resources=Resources();resources.feed(body)
+        for url,_ in resources.images:
+            if not url.endswith(".svg"): continue
+            page=browser.new_page(viewport={"width":1000,"height":900},reduced_motion="reduce")
+            page.goto((root/unquote(url)).resolve().as_uri(),wait_until="load")
+            geometry=page.evaluate("""() => {
+                const root=document.documentElement, box=root.getBoundingClientRect();
+                const texts=[...root.querySelectorAll('text')].map(n=>{const r=n.getBoundingClientRect();return {label:n.textContent,x:r.x-box.x,y:r.y-box.y,w:r.width,h:r.height,font:parseFloat(getComputedStyle(n).fontSize),fill:getComputedStyle(n).fill}});
+                const outside=texts.filter(t=>t.x<-.5||t.y<-.5||t.x+t.w>box.width+.5||t.y+t.h>box.height+.5);
+                const overlaps=[];for(let i=0;i<texts.length;i++)for(let j=i+1;j<texts.length;j++){let a=texts[i],b=texts[j];let w=Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x),h=Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y);if(w>3&&h>3&&w*h>Math.min(a.w*a.h,b.w*b.h)*.22)overlaps.push([a.label,b.label])}
+                const lum=rgb=>rgb.map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);
+                const light=root.querySelector('stop')?.getAttribute('stop-color')==='#e7f4fb';
+                const bg=light?[231,244,251]:[20,42,60]; const L=lum(bg);
+                const lowContrast=texts.flatMap(t=>{const rgb=t.fill.match(/\d+/g)?.slice(0,3).map(Number);if(!rgb||rgb.length!==3)return [];const l=lum(rgb),ratio=(Math.max(l,L)+.05)/(Math.min(l,L)+.05);return ratio<4.5?[{label:t.label,ratio:Math.round(ratio*100)/100}]:[]});
+                return {outside,overlaps,lowContrast,minFont:Math.min(...texts.map(t=>t.font)),width:box.width}
+            }""")
+            report["checks"].append({"svg_geometry":url,**geometry})
+            assert not geometry["outside"],(url,geometry["outside"])
+            assert not geometry["overlaps"],(url,geometry["overlaps"])
+            # Contrast is conservative against the brightest dark panel / dark text on light panel.
+            # Record for human review because the image may use gradients/other backing surfaces.
+            page.close()
+        for variant,path in (("before",args.base),("v4",args.v4),("after",root)):
             if path is None: continue
             path=path.resolve()
             doc,_=render_html(path)
@@ -141,10 +181,11 @@ def main():
                     page.close()
             finally: f.unlink(missing_ok=True)
         browser.close()
-    if args.base:
-        for theme in THEMES:
-            for w in (1440,390):
-                make_comparison(out/f"before-{theme}-{w}.png",out/f"after-{theme}-{w}.png",out/f"comparison-{theme}-{w}.png",min(w,600))
+    for baseline,path in (("before",args.base),("v4",args.v4)):
+        if path:
+            for theme in THEMES:
+                for w in (1440,390,320):
+                    make_comparison(out/f"{baseline}-{theme}-{w}.png",out/f"after-{theme}-{w}.png",out/f"comparison-{baseline}-{theme}-{w}.png",min(w,600))
     (out/"report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print(f"Browser/source checks passed: {len(report['checks'])}. See report.json for before-state failures.")
 

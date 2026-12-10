@@ -30,11 +30,11 @@ jobs:
           tmp="$(mktemp -d)"
           mkdir -p "$tmp/assets" "$tmp/scripts"
           cp scripts/render-contribution-dashboard.mjs "$tmp/scripts/"
-          cp assets/contribution-dashboard.svg "$tmp/assets/"
+          cp assets/contribution-dashboard.svg assets/contribution-dashboard-static.svg "$tmp/assets/"
           printf '<svg/>' > "$tmp/assets/contribution-flow.svg"
-          before="$(sha256sum "$tmp/assets/contribution-dashboard.svg")"
+          before="$(sha256sum "$tmp/assets/contribution-dashboard.svg" "$tmp/assets/contribution-dashboard-static.svg")"
           if (cd "$tmp" && node scripts/render-contribution-dashboard.mjs); then exit 1; fi
-          test "$before" = "$(sha256sum "$tmp/assets/contribution-dashboard.svg")"
+          test "$before" = "$(sha256sum "$tmp/assets/contribution-dashboard.svg" "$tmp/assets/contribution-dashboard-static.svg")"
       - name: Install browser test dependencies
         run: |
           python -m venv .visual-venv
@@ -46,7 +46,8 @@ jobs:
         run: |
           if [ -n "$BASE_SHA" ]; then
             git worktree add --detach "$RUNNER_TEMP/profile-before" "$BASE_SHA"
-            .visual-venv/bin/python scripts/visual-qa.py --base "$RUNNER_TEMP/profile-before" --out visual-evidence
+            git worktree add --detach "$RUNNER_TEMP/profile-v4" 4ebd248ed51d6588289a614c503d7d587590b7de
+            .visual-venv/bin/python scripts/visual-qa.py --base "$RUNNER_TEMP/profile-before" --v4 "$RUNNER_TEMP/profile-v4" --out visual-evidence
           else
             .visual-venv/bin/python scripts/visual-qa.py --out visual-evidence
           fi

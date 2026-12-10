@@ -17,45 +17,28 @@ Open to remote opportunities, freelance work and technical collaboration.
 
 ## Selected work
 
-### 01 — [SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)
+A portfolio of systems, from developer tooling to full-stack applications.
 
-<a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/motion/sdd-feature-static.svg" /><img src="./assets/motion/sdd-feature.svg" width="720" alt="Conceptual diagram of the documented specification, planning and verification workflow." /></picture></a>
+<p align="center">
+  <a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/motion/sdd-feature-static.svg" /><img src="./assets/motion/sdd-feature.svg" width="350" alt="SDD Workflow Kit — conceptual specification, planning, tasks and verification sequence based on the published methodology." /></picture></a>
+  <a href="https://github.com/RiverFlow96/FullStack-TodoList"><img src="./assets/motion/todo-card-static.svg" width="350" alt="FullStack TodoList — authentic cropped details of the published task manager screenshot, including the task card and assistant controls." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/RiverFlow96/FreeMarket"><img src="./assets/motion/market-card-static.svg" width="350" alt="FreeMarket — authentic framed crop of its published marketplace landing page." /></a>
+  <a href="https://github.com/RiverFlow96/uml-generator"><img src="./assets/motion/uml-card-static.svg" width="350" alt="UML Generator — original generated class diagram, framed without changing its content." /></a>
+</p>
 
-**Turn requests into scoped, verifiable work for developers and coding agents.** A portable workflow with project-specific approval gates, task dependencies, acceptance criteria and verification evidence.
+**[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)** — Portable specification-driven development for coding agents, with approval gates and verifiable tasks. [Methodology](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md).
 
-Python · Markdown · Specification-driven development
+**[FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)** — React and Django REST task management with JWT and AI task suggestions. [Demo](https://fullstack-todolist.pages.dev/).
 
-[Explore the kit](https://github.com/RiverFlow96/sdd-workflow-kit) · [Read its methodology](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md)
+**[FreeMarket](https://github.com/RiverFlow96/FreeMarket)** — React and Django REST commerce with buyer and seller flows. [Demo](https://freemarket-7vy.pages.dev/).
 
----
-
-### 02 — [FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)
-
-<a href="https://github.com/RiverFlow96/FullStack-TodoList"><img src="./assets/motion/todo-proof.png" width="560" alt="Original screenshot published by the TodoList repository." /></a>
-
-A task manager with JWT authentication, personalized groups, REST APIs and AI-generated task suggestions. Built as a full-stack portfolio project using React, Django REST Framework and OpenRouter.
-
-[Source and setup](https://github.com/RiverFlow96/FullStack-TodoList) · [Published demo](https://fullstack-todolist.pages.dev/)
-
-### 03 — [UML Generator](https://github.com/RiverFlow96/uml-generator)
-
-<a href="https://github.com/RiverFlow96/uml-generator"><img src="./assets/motion/uml-proof.png" width="560" alt="Original generated UML diagram example from the repository; shows class relationships." /></a>
-
-A developer utility that analyzes Python and Java source code without executing it and exports class diagrams to PNG or editable Excalidraw files.
-
-[Source and examples](https://github.com/RiverFlow96/uml-generator)
-
-### 04 — [FreeMarket](https://github.com/RiverFlow96/FreeMarket)
-
-Full-stack commerce project with a React frontend and Django REST API for users, products and categories.
-
-[Source and setup](https://github.com/RiverFlow96/FreeMarket) · [Published demo](https://freemarket-7vy.pages.dev/)
-
-[Explore all public repositories →](https://github.com/RiverFlow96?tab=repositories)
+**[UML Generator](https://github.com/RiverFlow96/uml-generator)** — Python and Java source analysis, PNG and Excalidraw class diagrams.
 
 ## Technology Lab
 
-Four complementary layers: experience sends requests to application services; applications can call intelligence and automation tools; data and delivery services support the system. The diagrams describe a representative architecture, not a claim that every tool is used in every project.
+Four connected layers of a representative software system: experience, application services, intelligence and delivery. The illustrations show conceptual relationships, not live telemetry.
 
 <p align="center">
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/motion/stack-1-static.svg" /><img src="./assets/motion/stack-1.svg" width="350" alt="Frontend: React, Next.js, TypeScript and Tailwind CSS. Browser sends an HTTP request." /></picture>
@@ -66,13 +49,20 @@ Four complementary layers: experience sends requests to application services; ap
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/motion/stack-4-static.svg" /><img src="./assets/motion/stack-4.svg" width="350" alt="Data and delivery: Supabase, Docker, Linux and GitHub Actions. Storage, builds and deployment." /></picture>
 </p>
 
+Open a motion plate to view its sequence again: [Experience](./assets/motion/stack-1.svg?raw=true) · [Application](./assets/motion/stack-2.svg?raw=true) · [Intelligence](./assets/motion/stack-3.svg?raw=true) · [Foundation](./assets/motion/stack-4.svg?raw=true).
+
 ## Engineering workflow
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/motion/workflow-static.svg" /><img src="./assets/motion/workflow.svg" width="420" alt="Request, specification, plan and tasks, authorized execution, verification, completion; feedback loops return changed scope or failed verification to earlier work." /></picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 500px)" srcset="./assets/motion/workflow-compact-static.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/motion/workflow-static.svg" />
+  <source media="(max-width: 500px)" srcset="./assets/motion/workflow-compact.svg" />
+  <img src="./assets/motion/workflow.svg" width="720" alt="Engineering workflow: request, specification, planning, implementation with tools, verification, delivery and feedback." />
+</picture>
 
 I favor specification-driven development: clarify scope, establish acceptance criteria, plan changes and verify the results before closing work. Agents can help with implementation and review within the authorized scope.
 
-[Read the documented SDD methodology](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md).
+[Read the documented SDD methodology](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md) · [Open the motion plate](./assets/motion/workflow.svg?raw=true).
 
 ## Contribution Flow
 
@@ -80,10 +70,10 @@ I favor specification-driven development: clarify scope, establish acceptance cr
 
 The chart counts days with GitHub contribution activity, not commits. The latest week may be partial. Updated from the repository's scheduled contribution workflow; the last valid snapshot remains available if a refresh fails.
 
-[View GitHub activity](https://github.com/RiverFlow96)
+[View GitHub activity](https://github.com/RiverFlow96) · [Open the motion plate](./assets/contribution-dashboard.svg?raw=true)
 
 ## Contact
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/motion/contact-static.svg" /><img src="./assets/motion/contact.svg" width="720" alt="Build something useful — RiverFlow." /></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/motion/contact-static.svg" /><img src="./assets/motion/contact.svg" width="720" alt="RiverFlow: turn an idea into a system." /></picture>
 
 Have a software project or an automation problem? [See my portfolio](https://portfolio-p6iv.onrender.com/) or [connect on LinkedIn](https://linkedin.com/in/riverflow96).
