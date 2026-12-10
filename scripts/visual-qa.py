@@ -160,7 +160,7 @@ def main():
                         assert ("hero-light-static.svg" in selected[0]) == (theme=="light"),(theme,selected)
                         report["checks"].append({"motion_sources":theme,"all_static":True,"count":len(selected)})
                         page.close()
-                    for name in ("hero","stack-1","workflow","contribution-dashboard"):
+                    for name in ("hero","sdd-feature","stack-1","stack-2","contribution-dashboard"):
                         for reduced in ("no-preference","reduce"):
                             page=browser.new_page(viewport={"width":1280,"height":960},color_scheme="dark",reduced_motion=reduced,device_scale_factor=1)
                             page.goto(f.as_uri(),wait_until="load")

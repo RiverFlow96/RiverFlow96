@@ -23,8 +23,10 @@ jobs:
       - name: Verify reproducible assets and malformed-input fallback
         run: |
           node --check scripts/render-motion.mjs
+          node --check scripts/render-editorial.mjs
           node --check scripts/render-contribution-dashboard.mjs
           node scripts/render-motion.mjs
+          node scripts/render-editorial.mjs
           node scripts/render-contribution-dashboard.mjs
           git diff --exit-code -- assets
           tmp="$(mktemp -d)"
@@ -46,7 +48,7 @@ jobs:
         run: |
           if [ -n "$BASE_SHA" ]; then
             git worktree add --detach "$RUNNER_TEMP/profile-before" "$BASE_SHA"
-            git worktree add --detach "$RUNNER_TEMP/profile-v4" 4ebd248ed51d6588289a614c503d7d587590b7de
+            git worktree add --detach "$RUNNER_TEMP/profile-v4" 83cb36e01ec56cfe649270cbb5d8750a0cca4608
             .visual-venv/bin/python scripts/visual-qa.py --base "$RUNNER_TEMP/profile-before" --v4 "$RUNNER_TEMP/profile-v4" --out visual-evidence
           else
             .visual-venv/bin/python scripts/visual-qa.py --out visual-evidence
