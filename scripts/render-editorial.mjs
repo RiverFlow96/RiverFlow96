@@ -62,15 +62,36 @@ function build(icons,evidence){
  // Two open constellation plates, no boxed skill tiles.
  function constellation(name,heading,left,right,accent,accent2){
    const defs=`${grad("p","#201817","#322623","#161413")}<radialGradient id="core"><stop stop-color="${accent}" stop-opacity=".19"/><stop offset="1" stop-color="${accent}" stop-opacity="0"/></radialGradient>`;
-   let body=`<rect width="484" height="328" rx="12" fill="url(#p)"/><ellipse cx="242" cy="176" rx="120" ry="152" fill="url(#core)"/>${mono(20,28,heading,14,accent)}<path d="M242 52C195 103 288 132 242 175S195 247 242 296" fill="none" stroke="#9c726b" stroke-opacity=".48" stroke-width="2"/><path d="M242 52C195 103 288 132 242 175S195 247 242 296" fill="none" stroke="${accent}" stroke-width="3" class="sweep"/>`;
+   const curves=[
+     [[242,52],[195,103],[288,132],[242,175]],
+     [[242,175],[196,218],[195,247],[242,296]],
+   ];
+   const spine=curves.map(([start,...rest],i)=>`${i?"":`M${start.join(" ")}`}C${rest.map(point=>point.join(" ")).join(" ")}`).join("");
+   const sample=(curve,t,axis)=>{
+     const u=1-t;
+     return u**3*curve[0][axis]+3*u*u*t*curve[1][axis]+3*u*t*t*curve[2][axis]+t**3*curve[3][axis];
+   };
+   // Every segment is monotone in Y; intersect the actual rendered spine with each row.
+   const spineX=y=>{
+     const curve=curves.find(points=>y<=points[3][1]);
+     let lo=0,hi=1;
+     for(let i=0;i<28;i++){
+       const mid=(lo+hi)/2;
+       if(sample(curve,mid,1)<y)lo=mid;else hi=mid;
+     }
+     return Number(sample(curve,(lo+hi)/2,0).toFixed(3));
+   };
+   let body=`<rect width="484" height="328" rx="12" fill="url(#p)"/><ellipse cx="242" cy="176" rx="120" ry="152" fill="url(#core)"/>${mono(20,28,heading,14,accent)}<path class="spine" d="${spine}" fill="none" stroke="#9c726b" stroke-opacity=".48" stroke-width="2"/><path d="${spine}" fill="none" stroke="${accent}" stroke-width="3" class="sweep"/>`;
    const y0=96,step=55;
+   for(let i=0;i<4;i++){
+     const y=y0+i*step-9,x=spineX(y);
+     body+=`<g class="spine-junction" data-row="${i}"><path class="junction-left" d="M191 ${y}H${x}" stroke="${accent}" stroke-opacity=".46"/><path class="junction-right" d="M${x} ${y}H265" stroke="${accent2}" stroke-opacity=".46"/><circle class="junction-core" cx="${x}" cy="${y}" r="4" fill="#201817"/><g class="lit" style="animation-delay:${i*150}ms" fill="none" stroke-width="1.65"><path d="M${x} ${y-3.3}a3.3 3.3 0 0 0 0 6.6" stroke="${accent}"/><path d="M${x} ${y-3.3}a3.3 3.3 0 0 1 0 6.6" stroke="${accent2}"/></g></g>`;
+   }
    for(const [side,items,col] of [[0,left,accent],[1,right,accent2]]){
      body+=mono(side?268:20,55,items[0],13,col);
      for(let i=0;i<4;i++){
        const label=items[i+1], x=side?273:22,y=y0+i*step;
-       const nodeX=side?259:224;
-       const d=side?`M${nodeX} ${y-9}H${x-8}`:`M${x+194} ${y-9}H${nodeX}`;
-       body+=`<path d="${d}" stroke="${col}" stroke-opacity=".35"/><circle cx="${nodeX}" cy="${y-9}" r="3.4" fill="${col}" class="lit" style="animation-delay:${i*150}ms"/><circle cx="${x+16}" cy="${y-9}" r="20" fill="${col}" opacity=".10"/><circle cx="${x+16}" cy="${y-9}" r="19" fill="none" stroke="${col}" stroke-opacity=".42"/>`;
+       body+=`<circle cx="${x+16}" cy="${y-9}" r="20" fill="${col}" opacity=".10"/><circle cx="${x+16}" cy="${y-9}" r="19" fill="none" stroke="${col}" stroke-opacity=".42"/>`;
        const path=icons[label]; if(path&&path.startsWith("M"))body+=`<g transform="translate(${x+4} ${y-21})" fill="${col}"><path d="${path}"/></g>`;else body+=`<path d="M${x+7} ${y-9}h18M${x+16} ${y-18}v18" stroke="${col}" stroke-width="2"/>`;
        body+=t(x+44,y-3,label, label.length>12?18:20,C.ink,620);
      }
