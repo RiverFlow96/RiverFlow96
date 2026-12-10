@@ -30,5 +30,7 @@ function build(icons){
  const contact=frame(720,116,"RiverFlow — build systems that move ideas forward",`${flow("M22 25H698",cyan)}${txt(24,69,"Build something useful.",34,text,750)}${mono(26,94,"RIVERFLOW / ENGINEERING IN MOTION",15,mint)}`);
  return {"assets/motion/hero.svg":hero,"assets/motion/hero-light.svg":heroLight,...Object.fromEntries(groups.map((g,i)=>[`assets/motion/stack-${i+1}.svg`,graph(g)])),"assets/motion/workflow.svg":workflow,"assets/motion/sdd-feature.svg":featured,"assets/motion/contact.svg":contact};
 }
+function staticSVG(svg){return svg.replace('</style>','*{animation:none!important;transition:none!important}.current{opacity:0}</style>');}
+
 const icons = JSON.parse(readFileSync('assets/motion/brand-icons.json','utf8'));
-for (const [path, svg] of Object.entries(build(icons))) { mkdirSync('assets/motion',{recursive:true}); writeFileSync(path,svg); }
+for (const [path, svg] of Object.entries(build(icons))) { mkdirSync('assets/motion',{recursive:true}); writeFileSync(path,svg); writeFileSync(path.replace(/\.svg$/, '-static.svg'),staticSVG(svg)); }

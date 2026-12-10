@@ -17,4 +17,7 @@ function render(s){
 }
 const svg=render(readFileSync('assets/contribution-flow.svg','utf8'));
 writeFileSync('assets/contribution-dashboard.svg.tmp',svg+'\n');
+const still=svg.replace('</style>','.trace{animation:none!important}</style>');
+writeFileSync('assets/contribution-dashboard-static.svg.tmp',still+'\n');
 renameSync('assets/contribution-dashboard.svg.tmp','assets/contribution-dashboard.svg');
+renameSync('assets/contribution-dashboard-static.svg.tmp','assets/contribution-dashboard-static.svg');

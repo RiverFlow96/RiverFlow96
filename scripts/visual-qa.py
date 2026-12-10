@@ -1,10 +1,10 @@
 """Render actual repository README files using a documented GitHub-like browser approximation."""
-import argparse, json, os, re, subprocess, tempfile, xml.etree.ElementTree as ET
+import argparse, io, json, os, xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlparse, unquote
 from html.parser import HTMLParser
 import mistune
-from PIL import Image
+from PIL import Image, ImageChops
 from playwright.sync_api import sync_playwright
 
 WIDTHS = (1920, 1440, 1280, 768, 390, 320)
@@ -112,18 +112,28 @@ def main():
                         report["checks"].append({"variant":variant,"theme":theme,"width":width,**info})
                         page.close()
                 if variant=="after":
-                    for reduced in ("no-preference","reduce"):
-                        page=browser.new_page(viewport={"width":1280,"height":960},color_scheme="dark",reduced_motion=reduced,device_scale_factor=1)
+                    for theme in THEMES:
+                        page=browser.new_page(viewport={"width":390,"height":960},color_scheme=theme,reduced_motion="reduce")
                         page.goto(f.as_uri(),wait_until="load")
-                        locator=page.locator("img").first
-                        page.wait_for_timeout(180)
-                        one=locator.screenshot(path=str(out/f"motion-{reduced}-a.png"),animations="allow")
-                        page.wait_for_timeout(1100)
-                        two=locator.screenshot(path=str(out/f"motion-{reduced}-b.png"),animations="allow")
-                        changed=one!=two
-                        assert changed == (reduced=="no-preference"),f"Motion check {reduced}: {changed}"
-                        report["checks"].append({"motion":reduced,"frames_differ":changed})
+                        selected=page.locator("img[src$='.svg']").evaluate_all("(imgs) => imgs.map(i => i.currentSrc)")
+                        assert all(x.endswith("-static.svg") for x in selected),(theme,selected)
+                        assert ("hero-light-static.svg" in selected[0]) == (theme=="light"),(theme,selected)
+                        report["checks"].append({"motion_sources":theme,"all_static":True,"count":len(selected)})
                         page.close()
+                    for name in ("hero","stack-1","workflow","contribution-dashboard"):
+                        for reduced in ("no-preference","reduce"):
+                            page=browser.new_page(viewport={"width":1280,"height":960},color_scheme="dark",reduced_motion=reduced,device_scale_factor=1)
+                            page.goto(f.as_uri(),wait_until="load")
+                            locator=page.locator(f"img[src$='/{name}.svg']").first
+                            page.wait_for_timeout(180)
+                            one=locator.screenshot(path=str(out/f"motion-{name}-{reduced}-a.png"),animations="allow")
+                            page.wait_for_timeout(1100)
+                            two=locator.screenshot(path=str(out/f"motion-{name}-{reduced}-b.png"),animations="allow")
+                            a,b=(Image.open(io.BytesIO(x)).convert("RGB") for x in (one,two))
+                            changed=ImageChops.difference(a,b).getbbox() is not None
+                            assert changed == (reduced=="no-preference"),f"Motion check {name} {reduced}: {changed}"
+                            report["checks"].append({"asset":name,"motion":reduced,"frames_differ":changed})
+                            page.close()
                     page=browser.new_page(viewport={"width":390,"height":960},color_scheme="dark",reduced_motion="reduce")
                     page.goto(f.as_uri(),wait_until="load")
                     for i,im in enumerate(page.locator("main img").all()):
