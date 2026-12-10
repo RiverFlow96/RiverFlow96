@@ -1,15 +1,24 @@
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, renameSync } from 'node:fs';
 function render(s){
  const levels=new Map([...s.matchAll(/\.c\.(c[0-9a-z]+)\{fill:var\(--c([0-4])\)/g)].map(m=>[m[1],Number(m[2])]));
  const cells=[...s.matchAll(/<rect class="c(?: (c[0-9a-z]+))?" x="(\d+)" y="(\d+)"/g)].map(m=>({x:+m[2],y:+m[3],level:m[1]?levels.get(m[1]):0}));
- if(cells.length<300||cells.length>380||cells.some(c=>c.level===undefined||!Number.isInteger(c.level)||c.level<0||c.level>4))throw Error("Unexpected contribution SVG format");
+ if(cells.length<300||cells.length>380||cells.some(c=>!Number.isInteger(c.level)||c.level<0||c.level>4))throw Error("Unexpected contribution SVG format");
+ const unique=new Set(cells.map(c=>`${c.x},${c.y}`));
+ if(unique.size!==cells.length)throw Error("Duplicate contribution cells");
  const xs=[...new Set(cells.map(c=>c.x))].sort((a,b)=>a-b);
+ if(xs.length<50||xs.length>54)throw Error("Unexpected week count");
  const counts=xs.map(x=>cells.filter(c=>c.x===x&&c.level>0).length);
- const active=cells.filter(c=>c.level>0).length, recent=counts.slice(-12), recentCount=recent.reduce((a,b)=>a+b,0), activeWeeks=counts.filter(n=>n>0).length;
- const colors=["#182438","#164e63","#0e7490","#14b8a6","#5eead4"];
- const grid=cells.map(c=>`<rect x="${24+xs.indexOf(c.x)*17}" y="${94+(c.y-2)/16*17}" width="13" height="13" rx="3" fill="${colors[c.level]}"/>`).join("");
- const bars=recent.map((n,i)=>`<rect x="${47+i*72}" y="${338-n*16}" width="42" height="${n*16}" rx="4" fill="#5eead4" opacity="${.45+i*.045}" class="bar" style="animation-delay:${i*45}ms"/><text x="${68+i*72}" y="${330-n*16}" text-anchor="middle" font-size="11" fill="#c4d4e6">${n}</text>`).join("");
- return `<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="GitHub contribution dashboard: ${active} active days in the generated grid, ${recentCount} in the last 12 calendar columns"><title>RiverFlow contribution dashboard</title><defs><style>text{font-family:system-ui,Arial,sans-serif}.mono{font-family:monospace;letter-spacing:1px}.bar{transform-box:fill-box;transform-origin:bottom;animation:rise .7s ease-out both}@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style></defs><rect x="1" y="1" width="958" height="438" rx="16" fill="#0b1323" stroke="#34445d"/><text x="24" y="29" class="mono" fill="#a2b6d0" font-size="13">RF / CONTRIBUTION DASHBOARD</text><text x="24" y="68" fill="#edf2ff" font-size="23" font-weight="700">${active} active days</text><text x="340" y="68" fill="#edf2ff" font-size="23" font-weight="700">${activeWeeks} active weeks</text><text x="936" y="68" text-anchor="end" fill="#7dd3fc" font-size="14">GitHub calendar snapshot</text>${grid}<text x="24" y="226" fill="#a2b6d0" font-size="12">Contribution intensity</text>${colors.map((c,i)=>`<rect x="${156+i*18}" y="215" width="13" height="13" rx="2" fill="${c}"/>`).join("")}<text x="936" y="226" text-anchor="end" fill="#a2b6d0" font-size="12">Older → newer</text><path d="M24 244H936" stroke="#29364c"/><text x="24" y="267" class="mono" fill="#a2b6d0" font-size="12">LAST 12 CALENDAR WEEKS / ACTIVE DAYS PER WEEK</text><text x="936" y="267" text-anchor="end" fill="#5eead4" font-size="13">${recentCount} active days</text><g transform="translate(0 70)"><path d="M24 338H936" stroke="#34445d"/>${bars}</g><text x="24" y="430" fill="#a2b6d0" font-size="10">Source: generated GitHub contribution grid. Active days, not commit counts. Latest week may be partial.</text></svg>`;
+ const recent=counts.slice(-12),active=cells.filter(c=>c.level>0).length,recentCount=recent.reduce((a,b)=>a+b,0);
+ const pts=recent.map((n,i)=>[30+i*38.4,190-n*10]);
+ const d=pts.map(([x,y],i)=>`${i?"L":"M"}${x.toFixed(1)} ${y}`).join(" ");
+ const area=d+` L452.4 190 H30 Z`;
+ const nodes=pts.map(([x,y],i)=>`<circle cx="${x.toFixed(1)}" cy="${y}" r="${recent[i]===0?2.5:4}" fill="${recent[i]===0?"#8395ab":"#5eead4"}"/>`).join("");
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="484" height="246" viewBox="0 0 484 246" role="img" aria-label="${active} active days in the full contribution grid; ${recentCount} active days in the latest 12 calendar weeks"><title>RiverFlow contribution current</title><defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#142a3c"/><stop offset="1" stop-color="#070d18"/></linearGradient><linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#38bdf8" stop-opacity=".42"/><stop offset="1" stop-color="#38bdf8" stop-opacity=".04"/></linearGradient><style>text{font-family:system-ui,Arial,sans-serif}.trace{stroke-dasharray:800;animation:draw 3.4s ease-out 1 both}@keyframes draw{from{stroke-dashoffset:800}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.trace{animation:none}}</style></defs><rect x="1" y="1" width="482" height="244" rx="19" fill="url(#b)" stroke="#365168"/><text x="20" y="29" fill="#7dd3fc" font-size="18" font-weight="700">CONTRIBUTION CURRENT</text><path d="M20 40H464" stroke="#365168"/><text x="20" y="76" fill="#edf6ff" font-size="33" font-weight="800">${active}</text><text x="20" y="98" fill="#bbcbde" font-size="18">Active days · full grid</text><text x="270" y="76" fill="#5eead4" font-size="33" font-weight="800">${recentCount}</text><text x="270" y="98" fill="#bbcbde" font-size="18">Latest 12 weeks</text><path d="M30 120H453M30 155H453M30 190H453" stroke="#365168" stroke-dasharray="2 6"/><path d="${area}" fill="url(#river)"/><path d="${d}" fill="none" stroke="#23485d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#7dd3fc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" class="trace"/>${nodes}<text x="20" y="218" fill="#bbcbde" font-size="17">Weekly active days · 0–7</text><text x="464" y="218" text-anchor="end" fill="#bbcbde" font-size="17">Older → latest</text></svg>`;
+
 }
-const svg = render(readFileSync('assets/contribution-flow.svg','utf8'));
-writeFileSync('assets/contribution-dashboard.svg', svg + '\n');
+const svg=render(readFileSync('assets/contribution-flow.svg','utf8'));
+writeFileSync('assets/contribution-dashboard.svg.tmp',svg+'\n');
+const still=svg.replace('</style>','.trace{animation:none!important}</style>');
+writeFileSync('assets/contribution-dashboard-static.svg.tmp',still+'\n');
+renameSync('assets/contribution-dashboard.svg.tmp','assets/contribution-dashboard.svg');
+renameSync('assets/contribution-dashboard-static.svg.tmp','assets/contribution-dashboard-static.svg');

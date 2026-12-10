@@ -1,108 +1,58 @@
-<div align="center">
+# Yordany Almeda Riveron
 
-<a href="https://portfolio-p6iv.onrender.com">
-  <img src="./assets/hero-v3.svg" width="100%" alt="Yordany Almeda — RiverFlow, Full Stack Developer, AI Engineering and Automation" />
-</a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/editorial/hero-light-static.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/hero-static.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/editorial/hero-light.svg" />
+  <img src="./assets/editorial/hero.svg" width="720" alt="RiverFlow — software engineering, AI systems and automation. A luminous abstract data ribbon." />
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=7DD3FC&center=true&vCenter=true&width=680&lines=Building+full-stack+applications;Integrating+AI+into+real+systems;Automating+repetitive+work;Engineering+with+intent" alt="Building full-stack applications, integrating AI, automating work" />
+**Full-stack developer · AI integration · Workflow automation**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0e7490?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://portfolio-p6iv.onrender.com)
-[![Repositories](https://img.shields.io/badge/REPOSITORIES-172554?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RiverFlow96?tab=repositories)
-[![Open to work](https://img.shields.io/badge/OPEN_TO_WORK-065f46?style=for-the-badge&logoColor=white)](#contacto)
+I build web applications and connect software, AI models and tools into maintainable systems. Computer Science Engineering student with approximately four years of hands-on development experience.
 
-[Perfil](#perfil) · [Tecnologías](#technology-lab) · [Proyectos](#selected-work) · [Actividad](#contribution-flow)
+[Portfolio ↗](https://portfolio-p6iv.onrender.com/) &nbsp; · &nbsp; [LinkedIn ↗](https://linkedin.com/in/riverflow96) &nbsp; · &nbsp; [Repositories ↗](https://github.com/RiverFlow96?tab=repositories)
 
-</div>
+Open to remote opportunities, freelance work and technical collaboration.
 
-## Perfil
+## Selected work
 
-> Construyo aplicaciones web, integro inteligencia artificial y automatizo procesos para resolver problemas concretos.
+<a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/sdd-feature-static.svg" /><img src="./assets/editorial/sdd-feature.svg" width="720" alt="SDD Workflow Kit — conceptual specification and verification artwork, based on its published methodology." /></picture></a>
 
-Soy **Yordany Almeda**, estudiante de Ingeniería en Ciencias Informáticas y desarrollador Full Stack con aproximadamente cuatro años de experiencia práctica. Me interesa todo el ciclo de vida del software: desde diseñar la interfaz y la arquitectura hasta conectar APIs, agentes, datos y sistemas automatizados.
+**[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)** — Specification-driven development for coding agents, with approval gates, task dependencies and verification evidence. [Methodology ↗](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md)
 
-Actualmente profundizo en **ingeniería de IA, MCP, orquestación de agentes y desarrollo dirigido por especificaciones**.
+<p align="center">
+  <a href="https://github.com/RiverFlow96/FullStack-TodoList"><img src="./assets/editorial/todo-card-static.svg" width="350" alt="FullStack TodoList — genuine cropped task manager and assistant controls." /></a>
+  <a href="https://github.com/RiverFlow96/FreeMarket"><img src="./assets/editorial/market-card-static.svg" width="350" alt="FreeMarket — genuine cropped marketplace landing page." /></a>
+</p>
 
-## Technology Lab
+**[FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)** — Task management with JWT and AI suggestions. [Demo ↗](https://fullstack-todolist.pages.dev/)
 
-<div align="center">
-  <img src="./assets/tech-lab.svg" width="100%" alt="Frontend: React, Next.js, TypeScript, Tailwind. Backend: Python, Django, Node.js, REST. AI: OpenAI, Gemini, MCP, n8n. Data and delivery: Supabase, Docker, Linux, GitHub Actions." />
-</div>
+**[FreeMarket](https://github.com/RiverFlow96/FreeMarket)** — Commerce application with buyer and seller flows. [Demo ↗](https://freemarket-7vy.pages.dev/)
 
-### Connected systems
+<a href="https://github.com/RiverFlow96/uml-generator"><img src="./assets/editorial/uml-card-static.svg" width="720" alt="UML Generator — original generated class diagram, framed without changing its content." /></a>
 
-<img src="./assets/system-architecture.svg" width="100%" alt="Example architecture connecting a frontend, API, AI orchestration and data services" />
+**[UML Generator](https://github.com/RiverFlow96/uml-generator)** — Python and Java source analysis with PNG and editable Excalidraw exports.
 
-Mi interés no está únicamente en las tecnologías individuales, sino en cómo se combinan para construir sistemas útiles, mantenibles y automatizados.
+## Technology & systems
 
-## Selected Work
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/stack-1-static.svg" /><img src="./assets/editorial/stack-1.svg" width="350" alt="Application layer: React, Next.js, TypeScript, Tailwind, Python, Django, Node.js and REST APIs." /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/stack-2-static.svg" /><img src="./assets/editorial/stack-2.svg" width="350" alt="Systems layer: OpenAI, Gemini, MCP, n8n, Supabase, Docker, Linux and GitHub Actions." /></picture>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I favor specification-driven engineering: clarify the problem, define acceptance criteria, implement within scope and verify the results. The technology constellations represent areas of work, not live telemetry.
 
-<a href="https://github.com/RiverFlow96/sdd-workflow-kit"><img src="./assets/project-sdd.svg" alt="SDD Workflow Kit animated conceptual cover" width="100%" /></a>
+## Contribution flow
 
-**[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)**  
-Desarrollo dirigido por especificaciones para proyectos y agentes de programación.
+<p align="center">
+  <a href="https://github.com/RiverFlow96"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/contribution-dashboard-static.svg" /><img src="./assets/contribution-dashboard.svg" width="484" alt="Contribution current: active days in the generated calendar and weekly activity over the latest 12 calendar weeks." /></picture></a>
+</p>
 
-</td>
-<td width="50%" valign="top">
+<sub>Active contribution days, not commits. The latest week may be partial. Updated by the scheduled workflow; the last valid snapshot is retained if refresh fails.</sub>
 
-<a href="https://github.com/RiverFlow96/FullStack-TodoList"><img src="./assets/project-todo.svg" alt="FullStack TodoList animated conceptual cover" width="100%" /></a>
+---
 
-**[FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)**  
-Gestión de tareas con API REST, autenticación y asistente de IA.
+## Let's build something useful.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/RiverFlow96/FreeMarket"><img src="./assets/project-market.svg" alt="FreeMarket animated conceptual cover" width="100%" /></a>
-
-**[FreeMarket](https://github.com/RiverFlow96/FreeMarket)**  
-Comercio electrónico Full Stack con React y Django REST.
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/RiverFlow96/uml-generator"><img src="./assets/project-uml.svg" alt="UML Generator animated conceptual cover" width="100%" /></a>
-
-**[UML Generator](https://github.com/RiverFlow96/uml-generator)**  
-Genera diagramas de clases desde código Python y Java.
-
-</td>
-</tr>
-</table>
-
-<sub>Las portadas son ilustraciones conceptuales animadas, no capturas de las aplicaciones.</sub>
-
-[Todos mis repositorios públicos →](https://github.com/RiverFlow96?tab=repositories)
-
-## Engineering Workflow
-
-<img src="./assets/engineering-pipeline.svg" width="100%" alt="Specify, build, integrate and verify" />
-
-Combino especificaciones, implementación incremental, integración de IA y verificación técnica. Consulta mi [SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit) para explorar la metodología.
-
-## Contribution Flow
-
-<div align="center">
-
-<a href="https://github.com/RiverFlow96"><img src="./assets/contribution-flow.svg" width="100%" alt="Animated snake based on GitHub contributions; generated by a scheduled workflow" /></a>
-
-<img src="./assets/contribution-dashboard.svg" width="100%" alt="GitHub contribution dashboard: active days, calendar intensity and weekly activity" />
-
-</div>
-
-<sub>Datos del calendario de contribuciones de GitHub, actualizados junto con la animación. Los días activos no equivalen a número de commits. [Ver estadísticas y actividad en GitHub](https://github.com/RiverFlow96).</sub>
-
-## Contacto
-
-<a href="https://portfolio-p6iv.onrender.com"><img src="./assets/contact-v3.svg" width="100%" alt="Let's build something — open to remote work, freelance and collaboration" /></a>
-
-¿Tienes un proyecto, una oportunidad laboral o una idea que quieras automatizar?
-
-**[Visita mi portafolio](https://portfolio-p6iv.onrender.com)** · **[Conecta en GitHub](https://github.com/RiverFlow96)**
-
-<sub>RIVERFLOW / ENGINEERING LAB</sub>
+[Portfolio ↗](https://portfolio-p6iv.onrender.com/) · [LinkedIn ↗](https://linkedin.com/in/riverflow96) · [GitHub ↗](https://github.com/RiverFlow96)
