@@ -4,7 +4,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/editorial/hero-light-static.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/hero-static.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/editorial/hero-light.svg" />
-  <img src="./assets/editorial/hero.svg" width="720" alt="RiverFlow — software engineering, AI systems and automation. A luminous abstract data ribbon." />
+  <img src="./assets/editorial/hero.svg" width="720" alt="RiverFlow — software engineering, AI systems and automation. An RF monogram with connected data streams." />
 </picture>
 
 **Full-stack developer · AI integration · Workflow automation**
@@ -17,9 +17,10 @@ Open to remote opportunities, freelance work and technical collaboration.
 
 ## Selected work
 
-<a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/sdd-feature-static.svg" /><img src="./assets/editorial/sdd-feature.svg" width="720" alt="SDD Workflow Kit — conceptual specification and verification artwork, based on its published methodology." /></picture></a>
+<a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/sdd-feature-static.svg" /><img src="./assets/editorial/sdd-feature.svg" width="720" alt="SDD Workflow Kit — conceptual pipeline from specification through planning and tasks to verification." /></picture></a>
 
 **[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)** — Open-source tooling for coding agents, with approval gates and verifiable handoffs. [Methodology](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md)
+**Workflow:** Specification → Plan → Tasks → Verification.
 
 <p align="center">
   <a href="https://github.com/RiverFlow96/FullStack-TodoList"><img src="./assets/editorial/todo-card-static.svg" width="350" alt="FullStack TodoList — genuine cropped task manager and assistant controls." /></a>
