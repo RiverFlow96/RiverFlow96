@@ -1,58 +1,60 @@
 # Yordany Almeda Riveron
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/editorial/hero-light-static.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/hero-static.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/editorial/hero-light.svg" />
-  <img src="./assets/editorial/hero.svg" width="720" alt="RiverFlow — software engineering, AI systems and automation. A luminous abstract data ribbon." />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/systems/hero-light-static.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/systems/hero-static.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/systems/hero-light.svg" />
+  <img src="./assets/systems/hero.svg" width="760" alt="RiverFlow — Systems in motion. Conceptual diagram connecting an interface, services, data, automation and delivery." />
 </picture>
 
-**Full-stack developer · AI integration · Workflow automation**
+**Full-stack developer | AI integration &amp; automation**
 
-I connect web applications, APIs and AI workflows. I study Computer Science Engineering, and the demos, code and design decisions below show how I work.
+I build web applications, APIs and workflows that solve concrete problems. I'm studying Computer Science Engineering and open to remote development opportunities and freelance projects.
 
-[Portfolio](https://portfolio-p6iv.onrender.com/) &nbsp; · &nbsp; [LinkedIn](https://linkedin.com/in/riverflow96) &nbsp; · &nbsp; [Repositories](https://github.com/RiverFlow96?tab=repositories)
+[Explore my portfolio](https://riverflow.dpdns.org/) · [Download CV (EN)](https://riverflow.dpdns.org/cv/Yordany-Almeda-Riveron-CV-EN.pdf) · [CV en español](https://riverflow.dpdns.org/cv/Yordany-Almeda-Riveron-CV-ES.pdf) · [LinkedIn](https://linkedin.com/in/riverflow96)
 
-Open to remote opportunities, freelance work and technical collaboration.
+## Selected systems
 
-## Selected work
-
-<a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/sdd-feature-static.svg" /><img src="./assets/editorial/sdd-feature.svg" width="720" alt="SDD Workflow Kit — conceptual specification and verification artwork, based on its published methodology." /></picture></a>
-
-**[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)** — Open-source tooling for coding agents, with approval gates and verifiable handoffs. [Methodology](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md)
+### Applications
 
 <p align="center">
-  <a href="https://github.com/RiverFlow96/FullStack-TodoList"><img src="./assets/editorial/todo-card-static.svg" width="350" alt="FullStack TodoList — genuine cropped task manager and assistant controls." /></a>
-  <a href="https://github.com/RiverFlow96/FreeMarket"><img src="./assets/editorial/market-card-static.svg" width="350" alt="FreeMarket — genuine cropped marketplace landing page." /></a>
+  <a href="https://freemarket.riverflow.dpdns.org/"><img src="./assets/motion/market-proof.png" width="320" alt="Actual FreeMarket marketplace screenshot" /></a>
+  <a href="https://fullstack-todolist.pages.dev/"><img src="./assets/motion/todo-proof.png" width="320" alt="Actual FullStack TodoList task management application screenshot" /></a>
 </p>
 
-**[FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)** — Task management with JWT and AI suggestions. [Demo](https://fullstack-todolist.pages.dev/)
+**[FreeMarket](https://github.com/RiverFlow96/FreeMarket)** — Full-stack marketplace with buyer and seller flows, product search, JWT authentication and shopping cart. [Live app](https://freemarket.riverflow.dpdns.org/).
 
-**[FreeMarket](https://github.com/RiverFlow96/FreeMarket)** — Commerce application with buyer and seller flows. [Demo](https://freemarket-7vy.pages.dev/)
+**[Task Manager Pro](https://github.com/RiverFlow96/FullStack-TodoList)** — Collaborative full-stack task manager with priorities, authentication and AI suggestions. [Live app](https://fullstack-todolist.pages.dev/).
 
-<a href="https://github.com/RiverFlow96/uml-generator"><img src="./assets/editorial/uml-card-static.svg" width="720" alt="UML Generator — original generated class diagram, framed without changing its content." /></a>
+**POS Retail Platform** — Sales and inventory operations built with React, TypeScript, Django and PostgreSQL. [Application](https://pos-retail-web.onrender.com/) (authorized workspace access).
 
-**[UML Generator](https://github.com/RiverFlow96/uml-generator)** — Python and Java source analysis with PNG and editable Excalidraw exports.
+**CRM Personal** — Omnichannel customer-service workspace with CRM, scheduling and an AI assistant. [Request a private demonstration](https://riverflow.dpdns.org/#contact).
 
-## Technology & systems
+### Developer tools
 
-<p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/stack-1-static.svg" /><img src="./assets/editorial/stack-1.svg" width="350" alt="Application layer: React, Next.js, TypeScript, Tailwind, Python, Django, Node.js and REST APIs." /></picture>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/editorial/stack-2-static.svg" /><img src="./assets/editorial/stack-2.svg" width="350" alt="Systems layer: OpenAI, Gemini, MCP, n8n, Supabase, Docker, Linux and GitHub Actions." /></picture>
-</p>
+**[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)** — Tool-agnostic workflow kit for coding agents, turning requirements into specifications, plans, tasks and verifiable handoffs. [Read the methodology](https://github.com/RiverFlow96/sdd-workflow-kit/blob/main/docs/methodology.md).
 
-I use these tools to ship web products and connect AI workflows. The two maps show areas of work, not live telemetry.
+**[UML Generator](https://github.com/RiverFlow96/uml-generator)** — Static analysis of Python and Java source code with PNG and editable Excalidraw export. [Explore the repository](https://github.com/RiverFlow96/uml-generator).
+
+## Engineering approach
+
+- **Application:** React, TypeScript, Tailwind, accessible interfaces.
+- **Backend:** Python, Django REST Framework, REST APIs, JWT, PostgreSQL.
+- **AI systems:** LLM APIs, MCP, agent workflows and n8n.
+- **Delivery:** Git, Docker, GitHub Actions, Linux, tests and cloud deployment.
+
+I favor explicit requirements, maintainable architecture, automated verification and evidence before deployment. Explore the [source and case studies](https://riverflow.dpdns.org/#projects) for implementation details.
 
 ## Contribution flow
 
 <p align="center">
-  <a href="https://github.com/RiverFlow96"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/contribution-dashboard-static.svg" /><img src="./assets/contribution-dashboard.svg" width="484" alt="Contribution current: active days in the generated calendar and weekly activity over the latest 12 calendar weeks." /></picture></a>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/contribution-dashboard-static.svg" /><img src="./assets/contribution-dashboard.svg" width="484" alt="Active contribution days and weekly activity over the latest 12 calendar weeks." /></picture>
 </p>
 
-<sub>Active contribution days, not commits. The latest week may be partial. Updated by the scheduled workflow; the last valid snapshot is retained if refresh fails.</sub>
+<sub>Active contribution days, not commits. The latest week may be partial. Updated from the scheduled workflow; the last valid snapshot is retained if refresh fails.</sub>
 
 ---
 
 ## Let's build something useful.
 
-[Portfolio](https://portfolio-p6iv.onrender.com/) · [LinkedIn](https://linkedin.com/in/riverflow96) · [GitHub](https://github.com/RiverFlow96)
+[Portfolio &amp; contact](https://riverflow.dpdns.org/#contact) · [LinkedIn](https://linkedin.com/in/riverflow96) · [All repositories](https://github.com/RiverFlow96?tab=repositories)
