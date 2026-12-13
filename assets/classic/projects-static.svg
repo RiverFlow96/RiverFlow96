@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="32" viewBox="0 0 132 32" role="img" aria-label="PROJECTS">
+  <title>PROJECTS</title>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none } }</style>
+  <rect width="132" height="32" rx="5" fill="#172554"/>
+  <path d="M17 11L12 16L17 21M25 11L30 16L25 21M23 9L19 23" stroke="white" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="79" y="20.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="white">PROJECTS</text>
+</svg>
