@@ -1,5 +1,4 @@
 <div align="center">
-
 <a href="https://riverflow.dpdns.org/"><picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/classic/hero-light-static.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/hero-static.svg" />
@@ -26,10 +25,12 @@ I build retail and productivity apps with **React, TypeScript, Django and Postgr
 <tr>
 <td width="50%" valign="top">
 
+<div align="center">
 <a href="https://github.com/RiverFlow96/FreeMarket"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-market-static.svg" />
   <img src="./assets/project-market.svg" width="100%" alt="FreeMarket storefront illustration" />
 </picture></a>
+</div>
 
 **[FreeMarket](https://github.com/RiverFlow96/FreeMarket)**
 
@@ -40,14 +41,16 @@ Shoppers can repeat a search without another API call. The React hook caches res
 </td>
 <td width="50%" valign="top">
 
+<div align="center">
 <a href="https://github.com/RiverFlow96/FullStack-TodoList"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-todo-static.svg" />
   <img src="./assets/project-todo.svg" width="100%" alt="Task list with AI suggestions" />
 </picture></a>
+</div>
 
 **[FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)**
 
-An AI assistant drafts tasks from your existing list. One Django endpoint validates suggestions from four providers.
+Draft tasks from your current list. One Django endpoint checks suggestions from four AI providers.
 
 [Live app](https://fullstack-todolist.pages.dev/) · [AI code](https://github.com/RiverFlow96/FullStack-TodoList/blob/f0749b14eed7c7b46fe1233d021b7a8741a2bb5b/backend/apps/assistant/ai_service.py#L278-L297)
 
@@ -56,10 +59,12 @@ An AI assistant drafts tasks from your existing list. One Django endpoint valida
 <tr>
 <td width="50%" valign="top">
 
+<div align="center">
 <a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-sdd-static.svg" />
   <img src="./assets/project-sdd.svg" width="100%" alt="Specification, plan, tasks and verification" />
 </picture></a>
+</div>
 
 **[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)**
 
@@ -70,10 +75,12 @@ A Python CLI for teams and coding agents. It flags circular dependencies and tas
 </td>
 <td width="50%" valign="top">
 
+<div align="center">
 <a href="https://github.com/RiverFlow96/uml-generator"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-uml-static.svg" />
   <img src="./assets/project-uml.svg" width="100%" alt="Class diagram showing inheritance" />
 </picture></a>
+</div>
 
 **[UML Generator](https://github.com/RiverFlow96/uml-generator)**
 
@@ -87,24 +94,27 @@ Explore a Python or Java codebase without running it. Export class diagrams as P
 
 ## Technology lab
 
+<div align="center">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/tech-lab-static.svg" />
   <img src="./assets/tech-lab.svg" width="100%" alt="Frontend: React, Next.js, TypeScript and Tailwind. Backend: Python, Django, Node.js and REST. AI and automation: OpenAI, Gemini, MCP and n8n. Data and delivery: Supabase, Docker, Linux and GitHub Actions." />
 </picture>
+</div>
 
 ## Engineering workflow
 
+<div align="center">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/pipeline-static.svg" />
   <img src="./assets/engineering-pipeline.svg" width="100%" alt="Specify requirements, build the interface and API, integrate services and verify the result." />
 </picture>
+</div>
 
 I start with a small, testable change. For example, a missing image can return `200 OK` when a host serves HTML as a fallback. My [portfolio build](https://github.com/RiverFlow96/PortFolio/blob/b5b7ac53b734a9abe183f83f32bcb675e9797d96/.github/workflows/ci-cd.yml#L57-L78) checks the content type of each project image before deployment.
 
 ## Activity
 
 <div align="center">
-
 <a href="https://github.com/RiverFlow96?tab=repositories"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/contribution-dashboard-static.svg" />
   <img src="./assets/contribution-dashboard.svg" width="484" alt="Active contribution days across the GitHub grid and by week for the latest 12 calendar weeks." />
@@ -116,10 +126,12 @@ I start with a small, testable change. For example, a missing image can return `
 
 ## Contact
 
+<div align="center">
 <a href="https://riverflow.dpdns.org/#contact"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/contact-v3-static.svg" />
   <img src="./assets/contact-v3.svg" width="100%" alt="Open to remote work, freelance projects and collaboration. Contact me through my portfolio." />
 </picture></a>
+</div>
 
 <div align="center">
 
