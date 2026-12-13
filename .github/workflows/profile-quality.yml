@@ -24,9 +24,11 @@ jobs:
         run: |
           node --check scripts/render-motion.mjs
           node --check scripts/render-editorial.mjs
+          node --check scripts/render-systems.mjs
           node --check scripts/render-contribution-dashboard.mjs
           node scripts/render-motion.mjs
           node scripts/render-editorial.mjs
+          node scripts/render-systems.mjs
           node scripts/render-contribution-dashboard.mjs
           git diff --exit-code -- assets
           tmp="$(mktemp -d)"

@@ -91,7 +91,7 @@ def main():
     html,body=render_html(root)
     source_checks(root,body)
     report={"engine":"Chromium via Playwright; local approximation, not github.com renderer","checks":[],"external_requests_blocked":True}
-    urls=["https://portfolio-p6iv.onrender.com/","https://fullstack-todolist.pages.dev/","https://freemarket-7vy.pages.dev/","https://linkedin.com/in/riverflow96"]
+    urls=["https://riverflow.dpdns.org/","https://riverflow.dpdns.org/cv/Yordany-Almeda-Riveron-CV-EN.pdf","https://riverflow.dpdns.org/cv/Yordany-Almeda-Riveron-CV-ES.pdf","https://fullstack-todolist.pages.dev/","https://freemarket.riverflow.dpdns.org/","https://pos-retail-web.onrender.com/","https://linkedin.com/in/riverflow96"]
     def probe(url):
         try:
             with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0 RiverFlow profile link check"}),timeout=12) as response:
@@ -119,7 +119,8 @@ def main():
                 const overlaps=[];for(let i=0;i<texts.length;i++)for(let j=i+1;j<texts.length;j++){let a=texts[i],b=texts[j];let w=Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x),h=Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y);if(w>3&&h>3&&w*h>Math.min(a.w*a.h,b.w*b.h)*.22)overlaps.push([a.label,b.label])}
                 const lum=rgb=>rgb.map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);
                 const light=/hero-light(?:-static)?\.svg$/.test(location.pathname);
-                const bg=light?[246,233,223]:[52,38,35]; const L=lum(bg);
+                const systems=location.pathname.includes("/systems/");
+                const bg=systems?(light?[233,240,246]:[16,38,56]):(light?[246,233,223]:[52,38,35]); const L=lum(bg);
                 const lowContrast=texts.flatMap(t=>{const rgb=t.fill.match(/\d+/g)?.slice(0,3).map(Number);if(!rgb||rgb.length!==3)return [];const l=lum(rgb),ratio=(Math.max(l,L)+.05)/(Math.min(l,L)+.05);return ratio<4.5?[{label:t.label,ratio:Math.round(ratio*100)/100}]:[]});
                 return {outside,overlaps,lowContrast,minFont:Math.min(...texts.map(t=>t.font)),width:box.width}
             }""")
@@ -160,7 +161,7 @@ def main():
                         assert ("hero-light-static.svg" in selected[0]) == (theme=="light"),(theme,selected)
                         report["checks"].append({"motion_sources":theme,"all_static":True,"count":len(selected)})
                         page.close()
-                    for name in ("hero","sdd-feature","stack-1","stack-2","contribution-dashboard"):
+                    for name in ("hero","contribution-dashboard"):
                         for reduced in ("no-preference","reduce"):
                             page=browser.new_page(viewport={"width":1280,"height":960},color_scheme="dark",reduced_motion=reduced,device_scale_factor=1)
                             page.goto(f.as_uri(),wait_until="load")
