@@ -146,6 +146,9 @@ def main():
                         page.locator("img").evaluate_all("(imgs) => Promise.all(imgs.map(i => i.decode().catch(()=>{})))")
                         info=page.evaluate("""() => ({overflow:document.documentElement.scrollWidth-innerWidth,images:[...document.images].map(i=>({src:i.getAttribute('src'),current:i.currentSrc,loaded:i.complete&&i.naturalWidth>0,width:Math.round(i.getBoundingClientRect().width)}))})""")
                         if variant=="after":
+                            for image in info["images"]:
+                                if "/assets/classic/" in image["current"] or "/assets/project-" in image["current"]:
+                                    assert ("/mobile/" in image["current"]) == (width <= 768), (width, image)
                             assert info["overflow"]<=1,(theme,width,info["overflow"])
                             assert all(i["loaded"] for i in info["images"]),(theme,width,info)
                             assert ("hero-light.svg" in info["images"][0]["current"]) == (theme=="light"),(theme,info["images"][0])
@@ -177,6 +180,10 @@ def main():
                             page.close()
                     page=browser.new_page(viewport={"width":390,"height":960},color_scheme="dark",reduced_motion="reduce")
                     page.goto(f.as_uri(),wait_until="load")
+                    for panel in page.locator("main details").all():
+                        if not panel.evaluate("node => node.open"):
+                            panel.locator("summary").click()
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                     for i,im in enumerate(page.locator("main img").all()):
                         im.screenshot(path=str(out/f"section-mobile-{i:02}.png"))
                     page.close()
