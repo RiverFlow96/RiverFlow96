@@ -8,16 +8,16 @@
 
 # Yordany Almeda Riveron
 
-**Full-stack developer** · Open to remote roles and freelance projects
+I build **React and Django** apps for online shopping and task planning, plus **Python** tools for developers.
+
+Open to remote roles and freelance projects · [Get in touch](https://riverflow.dpdns.org/#contact)
 
 <a href="https://riverflow.dpdns.org/"><img src="./assets/classic/portfolio-static.svg" alt="Portfolio" width="132" /></a>
 <a href="https://github.com/RiverFlow96?tab=repositories"><img src="./assets/classic/projects-static.svg" alt="Public repositories" width="132" /></a>
 
-[Work](#selected-work) · [Stack](#technology-lab) · [Workflow](#engineering-workflow) · [Activity](#activity) · [Contact](#contact)
+[Résumé (PDF)](https://riverflow.dpdns.org/cv/Yordany-Almeda-Riveron-CV-EN.pdf) · [LinkedIn](https://linkedin.com/in/riverflow96)
 
 </div>
-
-I build retail and productivity apps with **React, TypeScript, Django and PostgreSQL**. I also write Python tools for developers and integrate AI into everyday workflows.
 
 ## Selected work
 
@@ -34,9 +34,9 @@ I build retail and productivity apps with **React, TypeScript, Django and Postgr
 
 **[FreeMarket](https://github.com/RiverFlow96/FreeMarket)**
 
-Shoppers can repeat a search without another API call. The React hook caches results for five minutes.
+Browse a product catalog and revisit recent searches. A React hook caches results for five minutes.
 
-[Live demo](https://freemarket.riverflow.dpdns.org/) · [Search code](https://github.com/RiverFlow96/FreeMarket/blob/0ded7c7cc86f30cb4664a5a569da681d771239f0/frontend/src/hooks/useProducts.ts#L23-L55)
+[Try demo](https://freemarket.riverflow.dpdns.org/) · [Search code](https://github.com/RiverFlow96/FreeMarket/blob/0ded7c7cc86f30cb4664a5a569da681d771239f0/frontend/src/hooks/useProducts.ts#L23-L55)
 
 </td>
 <td width="50%" valign="top">
@@ -50,9 +50,9 @@ Shoppers can repeat a search without another API call. The React hook caches res
 
 **[FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)**
 
-Draft tasks from your current list. One Django endpoint checks suggestions from four AI providers.
+Get task suggestions based on your current list. Django validates responses from four AI providers.
 
-[Live app](https://fullstack-todolist.pages.dev/) · [AI code](https://github.com/RiverFlow96/FullStack-TodoList/blob/f0749b14eed7c7b46fe1233d021b7a8741a2bb5b/backend/apps/assistant/ai_service.py#L278-L297)
+[Try demo](https://fullstack-todolist.pages.dev/) · [Validation code](https://github.com/RiverFlow96/FullStack-TodoList/blob/f0749b14eed7c7b46fe1233d021b7a8741a2bb5b/backend/apps/assistant/ai_service.py#L278-L297)
 
 </td>
 </tr>
@@ -110,7 +110,9 @@ Explore a Python or Java codebase without running it. Export class diagrams as P
 </picture>
 </div>
 
-I start with a small, testable change. For example, a missing image can return `200 OK` when a host serves HTML as a fallback. My [portfolio build](https://github.com/RiverFlow96/PortFolio/blob/b5b7ac53b734a9abe183f83f32bcb675e9797d96/.github/workflows/ci-cd.yml#L57-L78) checks the content type of each project image before deployment.
+**Catching broken images before deployment**
+
+A missing image can still return `200 OK` if the host serves an HTML fallback. My [portfolio build](https://github.com/RiverFlow96/PortFolio/blob/b5b7ac53b734a9abe183f83f32bcb675e9797d96/.github/workflows/ci-cd.yml#L57-L78) checks each project image’s content type to catch that case.
 
 ## Activity
 
@@ -135,8 +137,6 @@ I start with a small, testable change. For example, a missing image can return `
 
 <div align="center">
 
-**[Discuss a project](https://riverflow.dpdns.org/#contact)** · [Résumé (PDF)](https://riverflow.dpdns.org/cv/Yordany-Almeda-Riveron-CV-EN.pdf) · [LinkedIn](https://linkedin.com/in/riverflow96)
-
-<sub>RIVERFLOW / DESIGN · BUILD · AUTOMATE</sub>
+**[Discuss a project](https://riverflow.dpdns.org/#contact)** · [Back to projects](#selected-work)
 
 </div>
