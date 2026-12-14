@@ -1,25 +1,24 @@
 <div align="center">
 <a href="https://riverflow.dpdns.org/"><picture>
+  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/classic/mobile/hero-light-static.svg" />
+  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/hero-static.svg" />
+  <source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="./assets/classic/mobile/hero-light.svg" />
+  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/hero.svg" />
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/classic/hero-light-static.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/hero-static.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/classic/hero-light.svg" />
-  <img src="./assets/classic/hero.svg" width="100%" alt="RiverFlow · Full-stack development, AI integration and automation" />
+  <img src="./assets/classic/hero.svg" width="100%" alt="Yordany Almeda Riveron · RiverFlow · Full-stack developer" />
 </picture></a>
 
-# Yordany Almeda Riveron
+I build **React and Django** apps for retail and team operations, from the first screen to the PostgreSQL database.
 
-I build **React and Django** apps for online shopping and task planning, plus **Python** tools for developers.
+**Available for remote roles and freelance projects**
 
-Open to remote roles and freelance projects · [Get in touch](https://riverflow.dpdns.org/#contact)
-
-<a href="https://riverflow.dpdns.org/"><img src="./assets/classic/portfolio-static.svg" alt="Portfolio" width="132" /></a>
-<a href="https://github.com/RiverFlow96?tab=repositories"><img src="./assets/classic/projects-static.svg" alt="Public repositories" width="132" /></a>
-
-[Résumé (PDF)](https://riverflow.dpdns.org/cv/Yordany-Almeda-Riveron-CV-EN.pdf) · [LinkedIn](https://linkedin.com/in/riverflow96)
+[Portfolio](https://riverflow.dpdns.org/) · [Résumé (PDF)](https://riverflow.dpdns.org/cv/Yordany-Almeda-Riveron-CV-EN.pdf) · [LinkedIn](https://linkedin.com/in/riverflow96) · [Contact](https://riverflow.dpdns.org/#contact)
 
 </div>
 
-## Selected work
+# Selected work
 
 <table>
 <tr>
@@ -27,6 +26,8 @@ Open to remote roles and freelance projects · [Get in touch](https://riverflow.
 
 <div align="center">
 <a href="https://github.com/RiverFlow96/FreeMarket"><picture>
+  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/project-market-static.svg" />
+  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/project-market.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-market-static.svg" />
   <img src="./assets/project-market.svg" width="100%" alt="FreeMarket storefront illustration" />
 </picture></a>
@@ -34,15 +35,17 @@ Open to remote roles and freelance projects · [Get in touch](https://riverflow.
 
 **[FreeMarket](https://github.com/RiverFlow96/FreeMarket)**
 
-Browse a product catalog and revisit recent searches. A React hook caches results for five minutes.
+Search, sort and save six sample products. The full app uses a Django REST API.
 
-[Try demo](https://freemarket.riverflow.dpdns.org/) · [Search code](https://github.com/RiverFlow96/FreeMarket/blob/0ded7c7cc86f30cb4664a5a569da681d771239f0/frontend/src/hooks/useProducts.ts#L23-L55)
+[Try demo](https://freemarket.riverflow.dpdns.org/demo) · [Search code](https://github.com/RiverFlow96/FreeMarket/blob/d45f8aab6ca1bf6b25f626adfae63f4f2501a17f/frontend/src/pages/ProductsPage.tsx#L287-L311)
 
 </td>
 <td width="50%" valign="top">
 
 <div align="center">
 <a href="https://github.com/RiverFlow96/FullStack-TodoList"><picture>
+  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/project-todo-static.svg" />
+  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/project-todo.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-todo-static.svg" />
   <img src="./assets/project-todo.svg" width="100%" alt="Task list with AI suggestions" />
 </picture></a>
@@ -50,9 +53,9 @@ Browse a product catalog and revisit recent searches. A React hook caches result
 
 **[FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)**
 
-Get task suggestions based on your current list. Django validates responses from four AI providers.
+Plan a launch with a guest checklist. Signed-in users can also request AI task suggestions.
 
-[Try demo](https://fullstack-todolist.pages.dev/) · [Validation code](https://github.com/RiverFlow96/FullStack-TodoList/blob/f0749b14eed7c7b46fe1233d021b7a8741a2bb5b/backend/apps/assistant/ai_service.py#L278-L297)
+[Try demo](https://fullstack-todolist.pages.dev/demo) · [AI validation](https://github.com/RiverFlow96/FullStack-TodoList/blob/f0749b14eed7c7b46fe1233d021b7a8741a2bb5b/backend/apps/assistant/views.py#L81-L88)
 
 </td>
 </tr>
@@ -61,6 +64,8 @@ Get task suggestions based on your current list. Django validates responses from
 
 <div align="center">
 <a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture>
+  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/project-sdd-static.svg" />
+  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/project-sdd.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-sdd-static.svg" />
   <img src="./assets/project-sdd.svg" width="100%" alt="Specification, plan, tasks and verification" />
 </picture></a>
@@ -68,7 +73,7 @@ Get task suggestions based on your current list. Django validates responses from
 
 **[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)**
 
-A Python CLI for teams and coding agents. It flags circular dependencies and tasks marked done without evidence.
+Turn a feature request into a plan for a coding agent. Catch circular dependencies and tasks closed without evidence.
 
 [See examples](https://github.com/RiverFlow96/sdd-workflow-kit/tree/main/examples)
 
@@ -77,6 +82,8 @@ A Python CLI for teams and coding agents. It flags circular dependencies and tas
 
 <div align="center">
 <a href="https://github.com/RiverFlow96/uml-generator"><picture>
+  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/project-uml-static.svg" />
+  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/project-uml.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-uml-static.svg" />
   <img src="./assets/project-uml.svg" width="100%" alt="Class diagram showing inheritance" />
 </picture></a>
@@ -92,12 +99,27 @@ Explore a Python or Java codebase without running it. Export class diagrams as P
 </tr>
 </table>
 
+<details>
+<summary>View screenshots from both applications</summary>
+
+[![FreeMarket storefront with search and seller tools](./assets/motion/market-proof.png)](https://freemarket.riverflow.dpdns.org/demo)
+
+[![TodoList workspace with task cards, filters and search](./assets/motion/todo-proof.png)](https://fullstack-todolist.pages.dev/demo)
+
+</details>
+
+### In development
+
+**POS Retail** tracks sales and stock movements. **CRM Personal** brings support conversations and appointment scheduling into one inbox. [Explore the projects](https://riverflow.dpdns.org/#projects) or [request a private walkthrough](https://riverflow.dpdns.org/#contact).
+
 ## Technology lab
 
 <div align="center">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/tech-lab-static.svg" />
-  <img src="./assets/tech-lab.svg" width="100%" alt="Frontend: React, Next.js, TypeScript and Tailwind. Backend: Python, Django, Node.js and REST. AI and automation: OpenAI, Gemini, MCP and n8n. Data and delivery: Supabase, Docker, Linux and GitHub Actions." />
+  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/stack-static.svg" />
+  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/stack.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/stack-static.svg" />
+  <img src="./assets/classic/stack.svg" width="100%" alt="React, TypeScript, Tailwind CSS, Python, Django, Django REST Framework, Gemini, MCP, n8n, PostgreSQL, Docker and GitHub Actions." />
 </picture>
 </div>
 
@@ -105,14 +127,17 @@ Explore a Python or Java codebase without running it. Export class diagrams as P
 
 <div align="center">
 <picture>
+  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/pipeline-static.svg" />
+  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/pipeline.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/pipeline-static.svg" />
   <img src="./assets/engineering-pipeline.svg" width="100%" alt="Specify requirements, build the interface and API, integrate services and verify the result." />
 </picture>
 </div>
 
-**Catching broken images before deployment**
+**How a product search works**<br>
+[React builds the query](https://github.com/RiverFlow96/FreeMarket/blob/d45f8aab6ca1bf6b25f626adfae63f4f2501a17f/frontend/src/pages/ProductsPage.tsx#L290-L300) → [Django filters the catalog](https://github.com/RiverFlow96/FreeMarket/blob/d45f8aab6ca1bf6b25f626adfae63f4f2501a17f/backend/apps/products/views.py#L28-L61) → [React renders the results](https://github.com/RiverFlow96/FreeMarket/blob/d45f8aab6ca1bf6b25f626adfae63f4f2501a17f/frontend/src/pages/ProductsPage.tsx#L573-L610)
 
-A missing image can still return `200 OK` if the host serves an HTML fallback. My [portfolio build](https://github.com/RiverFlow96/PortFolio/blob/b5b7ac53b734a9abe183f83f32bcb675e9797d96/.github/workflows/ci-cd.yml#L57-L78) checks each project image’s content type to catch that case.
+I use [Playwright and GitHub Actions](https://github.com/RiverFlow96/PortFolio/blob/eec22474812533a40c9923f762ed66cdc2f87953/.github/workflows/ci-cd.yml) to check my portfolio across screen sizes before deployment.
 
 ## Activity
 
@@ -122,7 +147,7 @@ A missing image can still return `200 OK` if the host serves an HTML fallback. M
   <img src="./assets/contribution-dashboard.svg" width="484" alt="Active contribution days across the GitHub grid and by week for the latest 12 calendar weeks." />
 </picture></a>
 
-<sub>Weekly bars count active days. The current week may be incomplete.</sub>
+<sub>The line tracks active days per week. The grid shows contribution history. The current week may be incomplete.</sub>
 
 </div>
 
@@ -130,6 +155,8 @@ A missing image can still return `200 OK` if the host serves an HTML fallback. M
 
 <div align="center">
 <a href="https://riverflow.dpdns.org/#contact"><picture>
+  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/contact-static.svg" />
+  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/contact.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/contact-v3-static.svg" />
   <img src="./assets/contact-v3.svg" width="100%" alt="Open to remote work, freelance projects and collaboration. Contact me through my portfolio." />
 </picture></a>
