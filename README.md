@@ -119,11 +119,11 @@ Desarrollo aplicaciones para comercios y equipos de trabajo con **React, TypeScr
   </picture>
 </a>
 
-<sub>La línea cuenta los días con actividad en cada semana. El color indica cuántas contribuciones hubo cada día.</sub>
-
 <a href="https://riverflow.dpdns.org/#contact"><picture>
   <source media="(max-width: 660px)" srcset="./assets/river/cierre-movil.svg">
   <img width="100%" src="./assets/river/cierre.svg" alt="Contactar a Yordany">
 </picture></a>
+
+[**Hablemos ↗**](https://riverflow.dpdns.org/#contact)
 
 <a href="https://github.com/RiverFlow96/PortFolio"><img src="./assets/river/repo-web.svg" height="36" alt="Código del portafolio"></a>
