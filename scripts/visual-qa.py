@@ -30,7 +30,8 @@ class Resources(HTMLParser):
 def source_checks(root, body):
     parser = Resources()
     parser.feed(body)
-    assert parser.h1 == 1, "A single textual H1 is required"
+    assert parser.h1 <= 1, "At most one textual H1 is allowed"
+    assert parser.h1 or any("RiverFlow" in alt for _,alt in parser.images), "Missing profile identity"
     assert parser.images, "No images"
     for url, alt in parser.images:
         assert alt.strip(), f"Missing alternative text: {url}"
@@ -41,7 +42,8 @@ def source_checks(root, body):
             tree = ET.parse(p)
             assert tree.getroot().tag.endswith("svg"), url
             assert not list(tree.iter("{http://www.w3.org/2000/svg}script")), url
-            assert "prefers-reduced-motion" in p.read_text(), url
+            if "-animado.svg" in url or "@keyframes" in p.read_text():
+                assert "prefers-reduced-motion" in p.read_text(), url
     for url in parser.links:
         assert url, "Empty link"
         if not urlparse(url).scheme and not url.startswith("#"):
@@ -151,7 +153,7 @@ def main():
                                     assert ("/mobile/" in image["current"]) == (width <= 768), (width, image)
                             assert info["overflow"]<=1,(theme,width,info["overflow"])
                             assert all(i["loaded"] for i in info["images"]),(theme,width,info)
-                            assert ("hero-light.svg" in info["images"][0]["current"]) == (theme=="light"),(theme,info["images"][0])
+                            assert info["images"][0]["current"].endswith("/movil-animado.svg" if width <= 660 else "/portada-animado.svg"), (theme,info["images"][0])
                         page.screenshot(path=str(out/f"{variant}-{theme}-{width}.png"),full_page=True,animations="allow")
                         report["checks"].append({"variant":variant,"theme":theme,"width":width,**info})
                         page.close()
@@ -160,11 +162,11 @@ def main():
                         page=browser.new_page(viewport={"width":390,"height":960},color_scheme=theme,reduced_motion="reduce")
                         page.goto(f.as_uri(),wait_until="load")
                         selected=page.locator("img[src$='.svg']").evaluate_all("(imgs) => imgs.map(i => i.currentSrc)")
-                        assert all(x.endswith("-static.svg") for x in selected),(theme,selected)
-                        assert ("hero-light-static.svg" in selected[0]) == (theme=="light"),(theme,selected)
+                        assert all(not x.endswith("-animado.svg") for x in selected),(theme,selected)
+                        assert selected[0].endswith("/movil.svg"),(theme,selected)
                         report["checks"].append({"motion_sources":theme,"all_static":True,"count":len(selected)})
                         page.close()
-                    for name in ("hero","contribution-dashboard"):
+                    for name in ("portada-animado","stack-animado","actividad-animado"):
                         for reduced in ("no-preference","reduce"):
                             page=browser.new_page(viewport={"width":1280,"height":960},color_scheme="dark",reduced_motion=reduced,device_scale_factor=1)
                             page.goto(f.as_uri(),wait_until="load")
@@ -198,3 +200,4 @@ def main():
     print(f"Browser/source checks passed: {len(report['checks'])}. See report.json for before-state failures.")
 
 if __name__=="__main__": main()
+

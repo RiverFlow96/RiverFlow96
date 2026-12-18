@@ -1,169 +1,108 @@
-<div align="center">
-<a href="https://riverflow.dpdns.org/"><picture>
-  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/classic/mobile/hero-light-static.svg" />
-  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/hero-static.svg" />
-  <source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="./assets/classic/mobile/hero-light.svg" />
-  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/hero.svg" />
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/classic/hero-light-static.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/hero-static.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/classic/hero-light.svg" />
-  <img src="./assets/classic/hero.svg" width="100%" alt="Yordany Almeda Riveron · RiverFlow · Full-stack developer" />
-</picture></a>
+<a href="https://riverflow.dpdns.org/">
+  <picture>
+    <source media="(max-width: 660px) and (prefers-reduced-motion: reduce)" srcset="./assets/river/movil.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/river/portada.svg">
+  <source media="(max-width: 660px)" srcset="./assets/river/movil-animado.svg">
+  <img src="./assets/river/portada-animado.svg" width="100%" alt="RiverFlow · Yordany Almeda Riveron · Desarrollador full stack">
+  </picture>
+</a>
 
-I build **React and Django** apps for retail and team operations, from the first screen to the PostgreSQL database.
+Desarrollo aplicaciones para comercios y equipos de trabajo con **React, TypeScript, Python y Django**. También creo herramientas para analizar código y automatizar tareas con IA.
 
-**Available for remote roles and freelance projects**
+**Disponible para trabajo remoto y proyectos freelance.**
 
-[Portfolio](https://riverflow.dpdns.org/) · [Résumé (PDF)](https://riverflow.dpdns.org/cv/Yordany-Almeda-Riveron-CV-EN.pdf) · [LinkedIn](https://linkedin.com/in/riverflow96) · [Contact](https://riverflow.dpdns.org/#contact)
+<a href="https://riverflow.dpdns.org/"><img src="./assets/river/portfolio.svg" height="36" alt="Portafolio"></a> <a href="https://linkedin.com/in/riverflow96"><img src="./assets/river/linkedin.svg" height="36" alt="LinkedIn"></a> <a href="https://riverflow.dpdns.org/cv/Yordany-Almeda-Riveron-CV-ES.pdf"><img src="./assets/river/cv.svg" height="36" alt="CV en español"></a> <a href="https://riverflow.dpdns.org/#contact"><img src="./assets/river/contacto.svg" height="36" alt="Contacto"></a>
 
-</div>
+<h3><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/seccion-1-movil.svg">
+  <img width="100%" src="./assets/river/seccion-1.svg" alt="Stack tecnológico">
+</picture></h3>
 
-# Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-<a href="https://github.com/RiverFlow96/FreeMarket"><picture>
-  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/project-market-static.svg" />
-  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/project-market.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-market-static.svg" />
-  <img src="./assets/project-market.svg" width="100%" alt="FreeMarket storefront illustration" />
-</picture></a>
-</div>
-
-**[FreeMarket](https://github.com/RiverFlow96/FreeMarket)**
-
-Search, sort and save six sample products. The full app uses a Django REST API.
-
-[Try demo](https://freemarket.riverflow.dpdns.org/demo) · [Search code](https://github.com/RiverFlow96/FreeMarket/blob/d45f8aab6ca1bf6b25f626adfae63f4f2501a17f/frontend/src/pages/ProductsPage.tsx#L287-L311)
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-<a href="https://github.com/RiverFlow96/FullStack-TodoList"><picture>
-  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/project-todo-static.svg" />
-  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/project-todo.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-todo-static.svg" />
-  <img src="./assets/project-todo.svg" width="100%" alt="Task list with AI suggestions" />
-</picture></a>
-</div>
-
-**[FullStack TodoList](https://github.com/RiverFlow96/FullStack-TodoList)**
-
-Plan a launch with a guest checklist. Signed-in users can also request AI task suggestions.
-
-[Try demo](https://fullstack-todolist.pages.dev/demo) · [AI validation](https://github.com/RiverFlow96/FullStack-TodoList/blob/f0749b14eed7c7b46fe1233d021b7a8741a2bb5b/backend/apps/assistant/views.py#L81-L88)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-<a href="https://github.com/RiverFlow96/sdd-workflow-kit"><picture>
-  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/project-sdd-static.svg" />
-  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/project-sdd.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-sdd-static.svg" />
-  <img src="./assets/project-sdd.svg" width="100%" alt="Specification, plan, tasks and verification" />
-</picture></a>
-</div>
-
-**[SDD Workflow Kit](https://github.com/RiverFlow96/sdd-workflow-kit)**
-
-Turn a feature request into a plan for a coding agent. Catch circular dependencies and tasks closed without evidence.
-
-[See examples](https://github.com/RiverFlow96/sdd-workflow-kit/tree/main/examples)
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-<a href="https://github.com/RiverFlow96/uml-generator"><picture>
-  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/project-uml-static.svg" />
-  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/project-uml.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/project-uml-static.svg" />
-  <img src="./assets/project-uml.svg" width="100%" alt="Class diagram showing inheritance" />
-</picture></a>
-</div>
-
-**[UML Generator](https://github.com/RiverFlow96/uml-generator)**
-
-Explore a Python or Java codebase without running it. Export class diagrams as PNGs or edit them in Excalidraw.
-
-[View diagram](https://github.com/RiverFlow96/uml-generator/blob/main/uml_class_diagram.png)
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary>View screenshots from both applications</summary>
-
-[![FreeMarket storefront with search and seller tools](./assets/motion/market-proof.png)](https://freemarket.riverflow.dpdns.org/demo)
-
-[![TodoList workspace with task cards, filters and search](./assets/motion/todo-proof.png)](https://fullstack-todolist.pages.dev/demo)
-
-</details>
-
-### In development
-
-**POS Retail** tracks sales and stock movements. **CRM Personal** brings support conversations and appointment scheduling into one inbox. [Explore the projects](https://riverflow.dpdns.org/#projects) or [request a private walkthrough](https://riverflow.dpdns.org/#contact).
-
-## Technology lab
-
-<div align="center">
 <picture>
-  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/stack-static.svg" />
-  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/stack.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/stack-static.svg" />
-  <img src="./assets/classic/stack.svg" width="100%" alt="React, TypeScript, Tailwind CSS, Python, Django, Django REST Framework, Gemini, MCP, n8n, PostgreSQL, Docker and GitHub Actions." />
+  <source media="(max-width: 660px) and (prefers-reduced-motion: reduce)" srcset="./assets/river/stack-movil.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/river/stack.svg">
+  <source media="(max-width: 660px)" srcset="./assets/river/stack-movil-animado.svg">
+  <img src="./assets/river/stack-animado.svg" width="100%" alt="Interfaces con React, TypeScript, Tailwind CSS, Vite, Vitest y Playwright. Backend con Python, Django, Django REST Framework, FastAPI y D1. IA y automatización con Gemini, MCP, n8n, Remotion y FFmpeg. Infraestructura con PostgreSQL, Docker, GitHub Actions y Cloudflare Workers.">
 </picture>
-</div>
 
-## Engineering workflow
+<h3><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/seccion-2-movil.svg">
+  <img width="100%" src="./assets/river/seccion-2.svg" alt="Aplicaciones web">
+</picture></h3>
 
-<div align="center">
-<picture>
-  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/pipeline-static.svg" />
-  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/pipeline.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/pipeline-static.svg" />
-  <img src="./assets/engineering-pipeline.svg" width="100%" alt="Specify requirements, build the interface and API, integrate services and verify the result." />
-</picture>
-</div>
-
-**How a product search works**<br>
-[React builds the query](https://github.com/RiverFlow96/FreeMarket/blob/d45f8aab6ca1bf6b25f626adfae63f4f2501a17f/frontend/src/pages/ProductsPage.tsx#L290-L300) → [Django filters the catalog](https://github.com/RiverFlow96/FreeMarket/blob/d45f8aab6ca1bf6b25f626adfae63f4f2501a17f/backend/apps/products/views.py#L28-L61) → [React renders the results](https://github.com/RiverFlow96/FreeMarket/blob/d45f8aab6ca1bf6b25f626adfae63f4f2501a17f/frontend/src/pages/ProductsPage.tsx#L573-L610)
-
-I use [Playwright and GitHub Actions](https://github.com/RiverFlow96/PortFolio/blob/eec22474812533a40c9923f762ed66cdc2f87953/.github/workflows/ci-cd.yml) to check my portfolio across screen sizes before deployment.
-
-## Activity
-
-<div align="center">
-<a href="https://github.com/RiverFlow96?tab=repositories"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/contribution-dashboard-static.svg" />
-  <img src="./assets/contribution-dashboard.svg" width="484" alt="Active contribution days across the GitHub grid and by week for the latest 12 calendar weeks." />
+<a href="https://freemarket.riverflow.dpdns.org/demo"><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/market-movil.svg">
+  <img width="100%" src="./assets/river/market.svg" alt="FreeMarket · React · TypeScript · Django REST · Busca, ordena y guarda productos sin registrarte. La demo usa un catálogo de seis artículos. · Probar la demo">
 </picture></a>
 
-<sub>The line tracks active days per week. The grid shows contribution history. The current week may be incomplete.</sub>
+<a href="https://gimnasio.riverflow.dpdns.org/"><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/gym-movil.svg">
+  <img width="100%" src="./assets/river/gym.svg" alt="Mi gimnasio · La Vila · React · Cloudflare Workers · D1 · Los socios entran con un QR válido por un minuto. Recepción gestiona las cuotas y las actividades. · Abrir la app">
+</picture></a>
 
-</div>
+<a href="https://fullstack-todolist.pages.dev/demo"><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/todo-movil.svg">
+  <img width="100%" src="./assets/river/todo.svg" alt="FullStack TodoList · React · Django · IA · Prueba una lista de tareas como invitado. Con una cuenta puedes pedir sugerencias a la IA. · Probar como invitado">
+</picture></a>
 
-## Contact
+<a href="https://github.com/RiverFlow96/FreeMarket"><img src="./assets/river/repo-market.svg" height="36" alt="Código · FreeMarket"></a> <a href="https://github.com/RiverFlow96/gimnasio-la-vila"><img src="./assets/river/repo-gym.svg" height="36" alt="Código · Mi gimnasio · La Vila"></a>
 
-<div align="center">
+<h3><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/seccion-3-movil.svg">
+  <img width="100%" src="./assets/river/seccion-3.svg" alt="Herramientas de desarrollo">
+</picture></h3>
+
+<a href="https://github.com/RiverFlow96/sdd-workflow-kit/tree/main/examples"><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/kit-movil.svg">
+  <img width="100%" src="./assets/river/kit.svg" alt="SDD Workflow Kit · Python · Markdown · Planifica cambios con agentes de programación. Detecta tareas sin verificar y dependencias cíclicas. · Ver ejemplos">
+</picture></a>
+
+<a href="https://github.com/RiverFlow96/uml-generator/blob/main/uml_class_diagram.png"><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/uml-movil.svg">
+  <img width="100%" src="./assets/river/uml.svg" alt="UML Generator · Python · Java · Excalidraw · Genera diagramas de clases sin ejecutar el código. Expórtalos a PNG o edítalos en Excalidraw. · Ver diagrama">
+</picture></a>
+
+<a href="https://github.com/RiverFlow96/sdd-workflow-kit"><img src="./assets/river/repo-kit.svg" height="36" alt="Código · SDD Workflow Kit"></a> <a href="https://github.com/RiverFlow96/uml-generator"><img src="./assets/river/repo-uml.svg" height="36" alt="Código · UML Generator"></a>
+
+<h3><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/seccion-4-movil.svg">
+  <img width="100%" src="./assets/river/seccion-4.svg" alt="Aplicaciones en desarrollo">
+</picture></h3>
+
+<a href="https://crm-dev.riverflow.dpdns.org/"><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/crm-movil.svg">
+  <img width="100%" src="./assets/river/crm.svg" alt="CRM Personal · Atención al cliente · Agenda · Consulta el historial de cada conversación y programa citas desde la bandeja de soporte. · Abrir versión de desarrollo">
+</picture></a>
+
+<a href="https://pos-retail-web.onrender.com/"><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/pos-movil.svg">
+  <img width="100%" src="./assets/river/pos.svg" alt="POS Retail · Punto de venta · Inventario · Registra ventas, calcula el cambio en efectivo y consulta los movimientos de inventario. · Abrir aplicación">
+</picture></a>
+
+<picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/flow-movil.svg">
+  <img width="100%" src="./assets/river/flow.svg" alt="FlowMedia AI · Python · Remotion · FFmpeg · Sincronizo subtítulos con la voz y pruebo cuándo cambiar de plano según las pausas del narrador. · En desarrollo">
+</picture>
+
+<h3><picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/seccion-5-movil.svg">
+  <img width="100%" src="./assets/river/seccion-5.svg" alt="Actividad en GitHub">
+</picture></h3>
+
+<a href="https://github.com/RiverFlow96?tab=overview#js-contribution-activity">
+  <picture>
+    <source media="(max-width: 660px) and (prefers-reduced-motion: reduce)" srcset="./assets/river/actividad-movil.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/river/actividad.svg">
+  <source media="(max-width: 660px)" srcset="./assets/river/actividad-movil-animado.svg">
+  <img src="./assets/river/actividad-animado.svg" width="100%" alt="Días con contribuciones por semana e intensidad diaria de la actividad en GitHub. Abrir el historial de RiverFlow96.">
+  </picture>
+</a>
+
+<sub>La línea cuenta los días con actividad en cada semana. El color indica cuántas contribuciones hubo cada día.</sub>
+
 <a href="https://riverflow.dpdns.org/#contact"><picture>
-  <source media="(max-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/classic/mobile/contact-static.svg" />
-  <source media="(max-width: 768px)" srcset="./assets/classic/mobile/contact.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/classic/contact-v3-static.svg" />
-  <img src="./assets/contact-v3.svg" width="100%" alt="Open to remote work, freelance projects and collaboration. Contact me through my portfolio." />
+  <source media="(max-width: 660px)" srcset="./assets/river/cierre-movil.svg">
+  <img width="100%" src="./assets/river/cierre.svg" alt="Contactar a Yordany">
 </picture></a>
-</div>
 
-<div align="center">
-
-**[Discuss a project](https://riverflow.dpdns.org/#contact)** · [Back to projects](#selected-work)
-
-</div>
+<a href="https://github.com/RiverFlow96/PortFolio"><img src="./assets/river/repo-web.svg" height="36" alt="Código del portafolio"></a>
