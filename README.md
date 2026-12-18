@@ -89,6 +89,13 @@ Desarrollo aplicaciones para comercios y equipos de trabajo con **React, TypeScr
   <img width="100%" src="./assets/river/seccion-5.svg" alt="Actividad en GitHub">
 </picture></h3>
 
+<picture>
+  <source media="(max-width: 660px)" srcset="./assets/river/resumen-movil.svg">
+  <img width="100%" src="./assets/river/resumen.svg" alt="Contribuciones históricas y número de repositorios públicos propios por lenguaje">
+</picture>
+
+<sub>El total suma las contribuciones que GitHub muestra en mis calendarios anuales. Cada lenguaje cuenta una vez por repositorio.</sub>
+
 <a href="https://github.com/RiverFlow96?tab=overview#js-contribution-activity">
   <picture>
     <source media="(max-width: 660px) and (prefers-reduced-motion: reduce)" srcset="./assets/river/actividad-movil.svg">
