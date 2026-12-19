@@ -30,26 +30,26 @@ Desarrollo aplicaciones para comercios y equipos de trabajo con **React, TypeScr
   <img width="100%" src="./assets/river/seccion-2.svg" alt="Aplicaciones web">
 </picture></h3>
 
-<a href="https://freemarket.riverflow.dpdns.org/demo"><picture>
+<a href="https://freemarket.riverflow.dpdns.org/demo">
+  <picture>
   <source media="(max-width: 660px)" srcset="./assets/river/market-movil.svg">
   <img width="100%" src="./assets/river/market.svg" alt="FreeMarket · React · TypeScript · Django REST · Busca, ordena y guarda productos sin registrarte. La demo usa un catálogo de seis artículos. · Probar la demo">
-</picture></a>
+  </picture>
+</a>
 
-[**Ver demo de FreeMarket ↗**](https://freemarket.riverflow.dpdns.org/demo)
-
-<a href="https://gimnasio.riverflow.dpdns.org/"><picture>
+<a href="https://gimnasio.riverflow.dpdns.org/">
+  <picture>
   <source media="(max-width: 660px)" srcset="./assets/river/gym-movil.svg">
   <img width="100%" src="./assets/river/gym.svg" alt="Mi gimnasio · La Vila · React · Cloudflare Workers · D1 · Los socios entran con un QR válido por un minuto. Recepción gestiona las cuotas y las actividades. · Abrir la app">
-</picture></a>
+  </picture>
+</a>
 
-[**Abrir Mi gimnasio · La Vila ↗**](https://gimnasio.riverflow.dpdns.org/)
-
-<a href="https://fullstack-todolist.pages.dev/demo"><picture>
+<a href="https://fullstack-todolist.pages.dev/demo">
+  <picture>
   <source media="(max-width: 660px)" srcset="./assets/river/todo-movil.svg">
   <img width="100%" src="./assets/river/todo.svg" alt="FullStack TodoList · React · Django · IA · Prueba una lista de tareas como invitado. Con una cuenta puedes pedir sugerencias a la IA. · Probar como invitado">
-</picture></a>
-
-[**Probar TodoList como invitado ↗**](https://fullstack-todolist.pages.dev/demo)
+  </picture>
+</a>
 
 <a href="https://github.com/RiverFlow96/FreeMarket"><img src="./assets/river/repo-market.svg" height="36" alt="Código · FreeMarket"></a> <a href="https://github.com/RiverFlow96/gimnasio-la-vila"><img src="./assets/river/repo-gym.svg" height="36" alt="Código · Mi gimnasio · La Vila"></a>
 
@@ -58,19 +58,19 @@ Desarrollo aplicaciones para comercios y equipos de trabajo con **React, TypeScr
   <img width="100%" src="./assets/river/seccion-3.svg" alt="Herramientas de desarrollo">
 </picture></h3>
 
-<a href="https://github.com/RiverFlow96/sdd-workflow-kit/tree/main/examples"><picture>
+<a href="https://github.com/RiverFlow96/sdd-workflow-kit/tree/main/examples">
+  <picture>
   <source media="(max-width: 660px)" srcset="./assets/river/kit-movil.svg">
   <img width="100%" src="./assets/river/kit.svg" alt="SDD Workflow Kit · Python · Markdown · Planifica cambios con agentes de programación. Detecta tareas sin verificar y dependencias cíclicas. · Ver ejemplos">
-</picture></a>
+  </picture>
+</a>
 
-[**Ver ejemplos del SDD Workflow Kit ↗**](https://github.com/RiverFlow96/sdd-workflow-kit/tree/main/examples)
-
-<a href="https://github.com/RiverFlow96/uml-generator/blob/main/uml_class_diagram.png"><picture>
+<a href="https://github.com/RiverFlow96/uml-generator/blob/main/uml_class_diagram.png">
+  <picture>
   <source media="(max-width: 660px)" srcset="./assets/river/uml-movil.svg">
   <img width="100%" src="./assets/river/uml.svg" alt="UML Generator · Python · Java · Excalidraw · Genera diagramas de clases sin ejecutar el código. Expórtalos a PNG o edítalos en Excalidraw. · Ver diagrama">
-</picture></a>
-
-[**Ver diagrama del UML Generator ↗**](https://github.com/RiverFlow96/uml-generator/blob/main/uml_class_diagram.png)
+  </picture>
+</a>
 
 <a href="https://github.com/RiverFlow96/sdd-workflow-kit"><img src="./assets/river/repo-kit.svg" height="36" alt="Código · SDD Workflow Kit"></a> <a href="https://github.com/RiverFlow96/uml-generator"><img src="./assets/river/repo-uml.svg" height="36" alt="Código · UML Generator"></a>
 
@@ -79,19 +79,19 @@ Desarrollo aplicaciones para comercios y equipos de trabajo con **React, TypeScr
   <img width="100%" src="./assets/river/seccion-4.svg" alt="Aplicaciones en desarrollo">
 </picture></h3>
 
-<a href="https://crm-dev.riverflow.dpdns.org/"><picture>
+<a href="https://crm-dev.riverflow.dpdns.org/">
+  <picture>
   <source media="(max-width: 660px)" srcset="./assets/river/crm-movil.svg">
   <img width="100%" src="./assets/river/crm.svg" alt="CRM Personal · Atención al cliente · Agenda · Consulta el historial de cada conversación y programa citas desde la bandeja de soporte. · Abrir versión de desarrollo">
-</picture></a>
+  </picture>
+</a>
 
-[**Abrir CRM Personal · acceso restringido ↗**](https://crm-dev.riverflow.dpdns.org/)
-
-<a href="https://pos-retail-web.onrender.com/"><picture>
+<a href="https://pos-retail-web.onrender.com/">
+  <picture>
   <source media="(max-width: 660px)" srcset="./assets/river/pos-movil.svg">
   <img width="100%" src="./assets/river/pos.svg" alt="POS Retail · Punto de venta · Inventario · Registra ventas, calcula el cambio en efectivo y consulta los movimientos de inventario. · Abrir aplicación">
-</picture></a>
-
-[**Abrir POS Retail ↗**](https://pos-retail-web.onrender.com/)
+  </picture>
+</a>
 
 <picture>
   <source media="(max-width: 660px)" srcset="./assets/river/flow-movil.svg">
@@ -108,8 +108,6 @@ Desarrollo aplicaciones para comercios y equipos de trabajo con **React, TypeScr
   <img width="100%" src="./assets/river/resumen.svg" alt="Contribuciones históricas y número de repositorios públicos propios por lenguaje">
 </picture>
 
-<sub>El total suma las contribuciones que GitHub muestra en mis calendarios anuales. Cada lenguaje cuenta una vez por repositorio.</sub>
-
 <a href="https://github.com/RiverFlow96?tab=overview#js-contribution-activity">
   <picture>
     <source media="(max-width: 660px) and (prefers-reduced-motion: reduce)" srcset="./assets/river/actividad-movil.svg">
@@ -119,11 +117,11 @@ Desarrollo aplicaciones para comercios y equipos de trabajo con **React, TypeScr
   </picture>
 </a>
 
-<a href="https://riverflow.dpdns.org/#contact"><picture>
+<a href="https://riverflow.dpdns.org/#contact">
+  <picture>
   <source media="(max-width: 660px)" srcset="./assets/river/cierre-movil.svg">
   <img width="100%" src="./assets/river/cierre.svg" alt="Contactar a Yordany">
-</picture></a>
-
-[**Hablemos ↗**](https://riverflow.dpdns.org/#contact)
+  </picture>
+</a>
 
 <a href="https://github.com/RiverFlow96/PortFolio"><img src="./assets/river/repo-web.svg" height="36" alt="Código del portafolio"></a>
